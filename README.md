@@ -105,6 +105,7 @@ skills/
 │   └── output/                       # 本机创建检查证据，不表示真实宿主已启用
 ├── oi-beginner-tutor/
 │   ├── oi-beginner-tutor/             # 中文入口、CHANGELOG、讲解与改错参考资料、对拍脚本
+│   ├── variants/gemini-web/          # Gemini 网页版单文件派生版 SKILL.md（内联参考资料，不含脚本）
 │   └── output/                       # 本机创建检查证据
 ├── guizang-ppt-skill/                # 第三方收录，AGPL-3.0
 │   ├── guizang-ppt-skill/             # 上游仓库根原样：入口、README、references、assets、scripts、LICENSE
@@ -162,7 +163,7 @@ docs/
 | [ddd-domain-relationships](skills/ddd-domain-relationships/ddd-domain-relationships/SKILL.md) | 1.0.1：分析双向多重性、角色、关系属性、有效期、历史和限定符。基于第 05–06、20–21、24 讲，并核对第 33 讲演进反例；采用 base，未安装，真实宿主行为未验证。 |
 | [ddd-aggregate-design](skills/ddd-aggregate-design/ddd-aggregate-design/SKILL.md) | 1.0.1：从不变规则和并发场景比较聚合边界，分析封装、事务、版本保护与更新语义。基于第 14–17 讲，采用 base；未安装，真实宿主行为未验证。 |
 | [session-closeout-policy-check](skills/session-closeout-policy-check/session-closeout-policy-check/SKILL.md) | 1.0.0：会话收尾、提交前的通用规约审查；共享 Skill 评估符合性与规约演进，Codex/Claude Code 命令型 Hooks 显式触发，可选 Git 入口核对实际 index。采用 base；源包未安装，真实宿主事件未验证。 |
-| [oi-beginner-tutor](skills/oi-beginner-tutor/oi-beginner-tutor/SKILL.md) | 1.0.0：信息学奥赛（NOIP/CSP/洛谷）入门学生的解题辅导；按请求分流到完整讲解七段式（含 C++/Java 对照片段）、改正解与错误定位、数据规模解读、画图、提示梯度和学习方法；附支持 .cpp/.java/.py 的对拍脚本。从两段辅导会话提炼，采用 base；本机安装副本为整理前版本，尚未同步；对拍脚本已实测，真实宿主行为未验证，题单题号未逐一核实。 |
+| [oi-beginner-tutor](skills/oi-beginner-tutor/oi-beginner-tutor/SKILL.md) | 1.0.0：信息学奥赛（NOIP/CSP/洛谷）入门学生的解题辅导；按请求分流到完整讲解七段式（含 C++/Java 对照片段）、改正解与错误定位、数据规模解读、画图、提示梯度和学习方法；附支持 .cpp/.java/.py 的对拍脚本。另提供 [Gemini 网页版单文件派生版](skills/oi-beginner-tutor/variants/gemini-web/SKILL.md)（内联全部参考资料，不含脚本，未在 Gemini 中试用）。从两段辅导会话提炼，采用 base；本机安装副本为整理前版本，尚未同步；对拍脚本已实测，真实宿主行为未验证，题单题号未逐一核实。 |
 | [guizang-ppt-skill](skills/guizang-ppt-skill/guizang-ppt-skill/SKILL.md) | 第三方收录（[来源记录](skills/guizang-ppt-skill/upstream/SOURCE.md)）：生成单文件 HTML 横向翻页演示文稿，提供电子杂志和瑞士国际主义两种风格，含演讲者视图与静态校验脚本。上游 `op7418/guizang-ppt-skill` commit `93d21bf`，AGPL-3.0；原样保留，未安装，未运行。 |
 | [codex-ppt](skills/codex-ppt/codex-ppt/SKILL.md) | 第三方收录（[来源记录](skills/codex-ppt/upstream/SOURCE.md)）：把文章、报告、论文或大纲生成为风格统一的整页图片式 PPTX，内置 12 种风格说明，图片生成优先用宿主内置工具，脚本作为 API 回退。上游 `ningzimu/codex-ppt-skill` commit `941dcaf`（v0.6.0 之后），MIT；原样保留，未安装，未运行。 |
 | [image-to-editable-ppt](skills/image-to-editable-ppt/image-to-editable-ppt/SKILL.md) | 第三方收录（[来源记录](skills/image-to-editable-ppt/upstream/SOURCE.md)）：把幻灯片图片、PDF 或图片式 PPT/PPTX 重建为对象级可编辑的 PPTX，包内携带 `editppt` 命令行工具源码。上游 `ningzimu/image-to-editable-ppt-skill` commit `b7be494`（0.4.0 之后），MIT；原样保留，未安装，未运行。 |
