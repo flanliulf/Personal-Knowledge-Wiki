@@ -1,0 +1,40 @@
+{
+  "_说明": "build_docx.py、lint_sources.py、verify_docx.py 共用的配置示例。复制到项目里改名为 build.json，尖括号内全部换成实际值；以下划线开头的键是注释，脚本会忽略。相对路径相对于本配置文件所在目录。",
+
+  "template": "<相对或绝对路径>/<客户模板或上一版评审稿>.docx",
+  "src_dir": "..",
+  "chapters": [
+    "ch1-preface.md",
+    "ch2-architecture.md",
+    "ch3-interfaces.md",
+    "ch4-security.md",
+    "ch5-operations.md",
+    "appendix-1-traceability.md"
+  ],
+  "output": "../<项目名>-<文档名>V<版本>.docx",
+
+  "_version_row": "写入版本历史表第一个空行，各列顺序与表头一致。不需要时删掉这个键。",
+  "version_row": ["<版本>", "<YYYY-MM-DD>", "<修订说明>"],
+
+  "_styles": "留空表示全部按模板探测。探测不对时填样式名或样式 id，例如 {\"body\": \"正文缩进\", \"table\": \"网格型\"}。可用的键：h1 h2 h3 h4 body normal table。先用 --inspect 看模板里有哪些样式。",
+  "styles": {},
+
+  "_front_matter_end": "toc-title：保留到“目录”标题为止（默认）；first-h1：保留第一个一级标题之前的内容；none：模板内容全部清掉。",
+  "front_matter_end": "toc-title",
+
+  "_toc": "title 用来在模板里找目录标题；levels 是目录收录的标题级别；insert 为 false 时不插入目录域。",
+  "toc": {"title": "目录", "levels": "1-3", "insert": true},
+
+  "_heading_numbers": "auto：按模板里已有标题的写法探测（默认）；keep：照抄 Markdown 标题；strip：去掉章节号（模板标题自动编号时）；也可逐级指定章节号与标题之间的分隔符，例如 {\"1\": \".\", \"default\": \"\"}。",
+  "heading_numbers": "auto",
+
+  "h1_page_break": true,
+
+  "_text_width_cm": "null 表示按模板页面设置计算版心宽度。",
+  "text_width_cm": null,
+
+  "mono_font": "Consolas",
+  "table": {"header_fill": "D9E2F3", "border_color": "7F7F7F"},
+
+  "allow_missing": false
+}

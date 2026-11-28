@@ -107,6 +107,9 @@ skills/
 │   ├── oi-beginner-tutor/             # 中文入口、CHANGELOG、讲解与改错参考资料、对拍脚本
 │   ├── variants/gemini-web/          # Gemini 网页版单文件派生版 SKILL.md（内联参考资料，不含脚本）
 │   └── output/                       # 本机创建检查证据
+├── delivery-tech-design-doc/
+│   ├── delivery-tech-design-doc/      # 中文入口、CHANGELOG、六份参考资料、三个模板和六个脚本（不含任何客户模板）
+│   └── output/                       # 本机创建检查证据
 ├── guizang-ppt-skill/                # 第三方收录，AGPL-3.0
 │   ├── guizang-ppt-skill/             # 上游仓库根原样：入口、README、references、assets、scripts、LICENSE
 │   ├── upstream/                     # SOURCE.md：来源、版本、范围与核验记录
@@ -164,6 +167,7 @@ docs/
 | [ddd-aggregate-design](skills/ddd-aggregate-design/ddd-aggregate-design/SKILL.md) | 1.0.1：从不变规则和并发场景比较聚合边界，分析封装、事务、版本保护与更新语义。基于第 14–17 讲，采用 base；未安装，真实宿主行为未验证。 |
 | [session-closeout-policy-check](skills/session-closeout-policy-check/session-closeout-policy-check/SKILL.md) | 1.0.0：会话收尾、提交前的通用规约审查；共享 Skill 评估符合性与规约演进，Codex/Claude Code 命令型 Hooks 显式触发，可选 Git 入口核对实际 index。采用 base；源包未安装，真实宿主事件未验证。 |
 | [oi-beginner-tutor](skills/oi-beginner-tutor/oi-beginner-tutor/SKILL.md) | 1.0.0：信息学奥赛（NOIP/CSP/洛谷）入门学生的解题辅导；按请求分流到完整讲解七段式（含 C++/Java 对照片段）、改正解与错误定位、数据规模解读、画图、提示梯度和学习方法；附支持 .cpp/.java/.py 的对拍脚本。另提供 [Gemini 网页版单文件派生版](skills/oi-beginner-tutor/variants/gemini-web/SKILL.md)（内联全部参考资料，不含脚本，未在 Gemini 中试用）。从两段辅导会话提炼，采用 base；本机安装副本为整理前版本，尚未同步；对拍脚本已实测，真实宿主行为未验证，题单题号未逐一核实。 |
+| [delivery-tech-design-doc](skills/delivery-tech-design-doc/delivery-tech-design-doc/SKILL.md) | 1.0.0：在微盛（Wshoto）企微管家 SCRM 私有化交付项目或其他“标准产品加定制”的交付项目里，编制或修订交给客户评审的总体技术方案及同类文档（部署方案、运维手册、安全方案、容灾切换预案、接口对接说明）；默认露出公司和产品名称，开工时明确要求时可去品牌；覆盖前置材料核验、修订方案与批注逐条对账、大纲与逐节评审问题、事实分级与数字自洽、配图规格与图文回查、套客户 docx 模板生成 Word 并核对。附六个脚本（批注与修订提取、Markdown 转 Word 且样式按模板探测、源文件一致性检查、Word 结构核对、archify 图导出与字号报告、裁白边）和三个模板；不含客户模板。从一次真实修订提炼并已脱敏，采用 base；脚本已在原项目材料上复现原成品（图 13、表 72、批注与修订 0，逐块一致），已安装到本机用户级技能目录并被宿主发现；Word 未在 Word/WPS 中打开核对，真实触发率未验证（命令行登录过期），图中文字偏小问题只有画布宽度预算这一可靠办法；同类文档骨架和去品牌写法未在真实文档上用过。源包含公司和产品名称，公开提交前需确认。 |
 | [guizang-ppt-skill](skills/guizang-ppt-skill/guizang-ppt-skill/SKILL.md) | 第三方收录（[来源记录](skills/guizang-ppt-skill/upstream/SOURCE.md)）：生成单文件 HTML 横向翻页演示文稿，提供电子杂志和瑞士国际主义两种风格，含演讲者视图与静态校验脚本。上游 `op7418/guizang-ppt-skill` commit `93d21bf`，AGPL-3.0；原样保留，未安装，未运行。 |
 | [codex-ppt](skills/codex-ppt/codex-ppt/SKILL.md) | 第三方收录（[来源记录](skills/codex-ppt/upstream/SOURCE.md)）：把文章、报告、论文或大纲生成为风格统一的整页图片式 PPTX，内置 12 种风格说明，图片生成优先用宿主内置工具，脚本作为 API 回退。上游 `ningzimu/codex-ppt-skill` commit `941dcaf`（v0.6.0 之后），MIT；原样保留，未安装，未运行。 |
 | [image-to-editable-ppt](skills/image-to-editable-ppt/image-to-editable-ppt/SKILL.md) | 第三方收录（[来源记录](skills/image-to-editable-ppt/upstream/SOURCE.md)）：把幻灯片图片、PDF 或图片式 PPT/PPTX 重建为对象级可编辑的 PPTX，包内携带 `editppt` 命令行工具源码。上游 `ningzimu/image-to-editable-ppt-skill` commit `b7be494`（0.4.0 之后），MIT；原样保留，未安装，未运行。 |
@@ -257,6 +261,16 @@ list_rules 只生成待检查清单，density 只提供统计，路径脚本只�
 - [官方来源与边界](skills/session-closeout-policy-check/session-closeout-policy-check/references/source-provenance.md)与[行为验收计划](skills/session-closeout-policy-check/session-closeout-policy-check/references/behavior-cases.md)：官方能力核验、确定性脚本测试和真实宿主执行分开记录。
 
 源包使用内置 creator/lint 的 `base` 与 Codex 适用规则检查，Claude Code 兼容性另按官方资料核验。创建检查记录保存在本机 `skills/session-closeout-policy-check/output/creation-1.0.0/`，遵循 `.gitignore`；模板不是已安装配置，未注册任何 Hooks，未读取 transcript，未执行真实宿主行为验收。
+
+### 交付技术方案文档（Delivery Technical Design）
+
+- [Skill 入口](skills/delivery-tech-design-doc/delivery-tech-design-doc/SKILL.md)：在微盛（Wshoto）企微管家 SCRM 私有化交付项目或其他“标准产品加定制”的交付项目里，编制或修订交给客户评审的总体技术方案及部署方案、运维手册等同类文档。两种入口（从零编制首版、按评审意见修订），十步流程；默认写作立场是给规划值并写明假设，己方存疑项进内部核实清单；默认露出公司和产品名称，用户开工时明确要求时改用去品牌写法。
+- [前置材料清单](skills/delivery-tech-design-doc/delivery-tech-design-doc/references/intake-checklist.md)、[大纲模板](skills/delivery-tech-design-doc/delivery-tech-design-doc/references/outline-template.md)与[写作规则](skills/delivery-tech-design-doc/delivery-tech-design-doc/references/writing-rules.md)：五类材料与接收核验；逐节的评审问题、必备的表和图、常见客户意见；事实分级、数字自洽核对和图文回查。
+- [配图规范](skills/delivery-tech-design-doc/delivery-tech-design-doc/references/diagram-guide.md)：先写逐图规格再用 archify 制图；图中文字在版心宽度下偏小的度量办法和画布宽度预算。
+- [生成与核对](skills/delivery-tech-design-doc/delivery-tech-design-doc/references/build-and-verify.md)与[踩坑清单](skills/delivery-tech-design-doc/delivery-tech-design-doc/references/pitfalls.md)：脚本把 Markdown 套客户 docx 模板生成 Word，样式按模板探测；客户模板每次作为输入传入，不随包分发。
+- 模板：[内部对账文件](skills/delivery-tech-design-doc/delivery-tech-design-doc/assets/internal-ledger-template.md)、[图集说明与逐图规格](skills/delivery-tech-design-doc/delivery-tech-design-doc/assets/figure-spec-template.md)、[生成配置示例](skills/delivery-tech-design-doc/delivery-tech-design-doc/assets/build-config.example.json)。
+
+源包从一次真实的修订过程提炼，已剥离该项目的客户名称、域名、库名、账号名和具体数值；按用户确认保留了公司和产品名称。创建检查记录保存在本机 `skills/delivery-tech-design-doc/output/revision-1.0.0/validation.md`，遵循 `.gitignore`。
 
 ### 第三方 PPT 技能（Third-Party PPT Skills）
 
