@@ -305,7 +305,7 @@ list_rules 只生成待检查清单，density 只提供统计，路径脚本只�
 
 ### 第三方研究与 X 数据技能（Third-Party Research and X Data Skills）
 
-项目通过相对软链接提供 [last30days](.agents/skills/last30days) 和 [x-twitter-scraper](.agents/skills/x-twitter-scraper) 两个 Codex 入口。Claude Code 对应链接仅保存在本机。链接可解析不代表已配置凭据、连接服务或通过真实调用验证。
+项目通过相对软链接提供 [last30days](.agents/skills/last30days)、[x-twitter-scraper](.agents/skills/x-twitter-scraper)、[x-research](.agents/skills/x-research) 和 [x-scraper](.agents/skills/x-scraper) 四个 Codex 入口。Claude Code 对应链接仅保存在本机。链接可解析不代表已配置凭据、连接服务或通过真实调用验证。
 
 ### 第三方 PPT 技能（Third-Party PPT Skills）
 
