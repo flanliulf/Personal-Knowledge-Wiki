@@ -7,7 +7,7 @@
 | 路径 | 职责与当前内容 |
 | --- | --- |
 | [prompts/](prompts/) | 按独立资产子目录存放提示词及其配套内容；当前收录 Codex 会话标题整理提示词。 |
-| [skills/](skills/) | 按独立资产子目录存放 Agent 技能及配套内容；当前维护会话标题整理、技能创建、规范检查、教师研究、中文技术写作、事件风暴、领域关系、聚合设计、会话收尾规约检查、公众号文章获取、Arc 登录态 X 帖子检索和信息学奥赛解题辅导十二个源包；另原样收录 guizang-ppt-skill、codex-ppt 和 image-to-editable-ppt 三个第三方 PPT 生成 Skill。 |
+| [skills/](skills/) | 按独立资产子目录存放 Agent 技能及配套内容；当前维护会话标题整理、技能创建、规范检查、教师研究、中文技术写作、事件风暴、领域关系、聚合设计、会话收尾规约检查、公众号文章获取、Arc 登录态 X 帖子检索、信息学奥赛解题辅导和交付技术方案文档十三个源包；另原样收录 guizang-ppt-skill、codex-ppt 和 image-to-editable-ppt 三个第三方 PPT 生成 Skill。 |
 | [guidelines/](guidelines/) | 按上游项目收录规范指南原文、许可与来源记录；当前收录两份中文写作指南，均为外部参考资料。 |
 | [docs/](docs/) | 按主题和独立分析资产保存自行整理的技术研究、方案和分析文档，以及最小永久核验证据；当前收录本地消息表与 RocketMQ 分析、LMP 部署架构评审案例，以及 Java/Spring Boot 重构治理 D5 方案。 |
 | [AGENTS.md](AGENTS.md) | AI LLM / Agent 分析和维护本项目时的顶层规约。 |
