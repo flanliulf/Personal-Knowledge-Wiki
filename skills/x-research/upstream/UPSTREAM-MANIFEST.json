@@ -1,0 +1,78 @@
+{
+  "repository": "https://github.com/rohunvora/x-research-skill",
+  "commit": "623cca7f41f2fb859bdd01dd7328b7b15da110ed",
+  "upstream_directory": ".",
+  "archive_date": "2026-11-16",
+  "asset_name": "x-research",
+  "files": [
+    {
+      "path": ".gitignore",
+      "upstream_path": ".gitignore",
+      "sha256": "7f3b954a58f7c9011538a44d62d690e2a031b325688e4fd77ef5e789c45fccb5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "upstream_path": "CHANGELOG.md",
+      "sha256": "44fc78f4789ed1c8d10942d907d0bd52f6cfb964046e8bb6befcb0943944cdea"
+    },
+    {
+      "path": "README.md",
+      "upstream_path": "README.md",
+      "sha256": "d7b3565e418faba26f7f13c31742b40b43e99622f5399a09aba2692806e3cc5b"
+    },
+    {
+      "path": "SKILL.md",
+      "upstream_path": "SKILL.md",
+      "sha256": "5a016bbb97c4a2f7da2ac1f24f830c0600b12430c674da91a6e038e1e65f115c"
+    },
+    {
+      "path": "data/.gitkeep",
+      "upstream_path": "data/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/cache/.gitkeep",
+      "upstream_path": "data/cache/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/watchlist.example.json",
+      "upstream_path": "data/watchlist.example.json",
+      "sha256": "b0c1df48ef9fe92b0927685bddef73c5ff6e7d4688ec441a0ba26c4fd85b4e6a"
+    },
+    {
+      "path": "lib/api.ts",
+      "upstream_path": "lib/api.ts",
+      "sha256": "dc06fabf9dfa40386aa98d10ec49cc14f9d7b559a1f8f7b4e88d440ea06110b9"
+    },
+    {
+      "path": "lib/cache.ts",
+      "upstream_path": "lib/cache.ts",
+      "sha256": "b5eb072199ed27820d8316ca66706d2bbd5dbf976fc4fab1acef58a93b19980d"
+    },
+    {
+      "path": "lib/format.ts",
+      "upstream_path": "lib/format.ts",
+      "sha256": "70893dda1e922d01f00ce706f4c2df10a6df278b08a6cace88cf76850f4614f8"
+    },
+    {
+      "path": "references/x-api.md",
+      "upstream_path": "references/x-api.md",
+      "sha256": "e31c5970ee9f11d3e187ae62d8ac7f2ce1e77dd89a8b063855f06f1b452ddf76"
+    },
+    {
+      "path": "x-search.ts",
+      "upstream_path": "x-search.ts",
+      "sha256": "94dbd6c22aa8efe4ee44d6b33ef1967792003ed0a6f47f2be9eeeccf09635bbf"
+    }
+  ],
+  "upstream_documents": [],
+  "supplemental_licenses": [
+    {
+      "path": "licenses/MIT.txt",
+      "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt",
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

@@ -7,7 +7,7 @@
 | 路径 | 职责与当前内容 |
 | --- | --- |
 | [prompts/](prompts/) | 按独立资产子目录存放提示词及其配套内容；当前收录 Codex 会话标题整理提示词。 |
-| [skills/](skills/) | 按独立资产子目录存放 Agent 技能及配套内容；当前维护会话标题整理、技能创建、规范检查、教师研究、中文技术写作、事件风暴、领域关系、聚合设计、会话收尾规约检查、公众号文章获取、Arc 登录态 X 帖子检索、信息学奥赛解题辅导和交付技术方案文档十三个源包；另原样收录 guizang-ppt-skill、codex-ppt 和 image-to-editable-ppt 三个第三方 PPT 生成 Skill，以及 last30days 和 x-twitter-scraper。 |
+| [skills/](skills/) | 按独立资产子目录存放 Agent 技能及配套内容；当前维护会话标题整理、技能创建、规范检查、教师研究、中文技术写作、事件风暴、领域关系、聚合设计、会话收尾规约检查、公众号文章获取、Arc 登录态 X 帖子检索、信息学奥赛解题辅导和交付技术方案文档十三个源包；另原样收录 guizang-ppt-skill、codex-ppt 和 image-to-editable-ppt 三个第三方 PPT 生成 Skill，以及 last30days、x-twitter-scraper 和 x-research。 |
 | [guidelines/](guidelines/) | 按上游项目收录规范指南原文、许可与来源记录；当前收录两份中文写作指南，均为外部参考资料。 |
 | [docs/](docs/) | 按主题和独立分析资产保存自行整理的技术研究、方案和分析文档，以及最小永久核验证据；当前收录本地消息表与 RocketMQ 分析、LMP 部署架构评审案例，以及 Java/Spring Boot 重构治理 D5 方案。 |
 | [AGENTS.md](AGENTS.md) | AI LLM / Agent 分析和维护本项目时的顶层规约。 |
@@ -122,6 +122,9 @@ skills/
 ├── x-twitter-scraper/  # 第三方收录，MIT
 │   ├── x-twitter-scraper/  # 上游 Skill 包原文
 │   └── upstream/  # 来源、文件清单、仓库级说明与许可
+├── x-research/  # 第三方收录，MIT
+│   ├── x-research/  # 上游 Skill 包原文
+│   └── upstream/  # 来源、文件清单与补充许可文本
 ├── guizang-ppt-skill/                # 第三方收录，AGPL-3.0
 │   ├── guizang-ppt-skill/             # 上游仓库根原样：入口、README、references、assets、scripts、LICENSE
 │   ├── upstream/                     # SOURCE.md：来源、版本、范围与核验记录
@@ -190,6 +193,7 @@ docs/
 | [delivery-tech-design-doc](skills/delivery-tech-design-doc/delivery-tech-design-doc/SKILL.md) | 1.0.0：在微盛（Wshoto）企微管家 SCRM 私有化交付项目或其他“标准产品加定制”的交付项目里，编制或修订交给客户评审的总体技术方案及同类文档（部署方案、运维手册、安全方案、容灾切换预案、接口对接说明）；默认露出公司和产品名称，开工时明确要求时可去品牌；覆盖前置材料核验、修订方案与批注逐条对账、大纲与逐节评审问题、事实分级与数字自洽、配图规格与图文回查、套客户 docx 模板生成 Word 并核对。附六个脚本（批注与修订提取、Markdown 转 Word 且样式按模板探测、源文件一致性检查、Word 结构核对、archify 图导出与字号报告、裁白边）和三个模板；不含客户模板。从一次真实修订提炼并已脱敏，采用 base；脚本已在原项目材料上复现原成品（图 13、表 72、批注与修订 0，逐块一致），已安装到本机用户级技能目录并被宿主发现；Word 未在 Word/WPS 中打开核对，真实触发率未验证（命令行登录过期），图中文字偏小问题只有画布宽度预算这一可靠办法；同类文档骨架和去品牌写法未在真实文档上用过。源包含公司和产品名称，公开提交前需确认。 |
 | [last30days](skills/last30days/last30days/SKILL.md) | 第三方收录（[来源记录](skills/last30days/upstream/SOURCE.md)）。4.1.0 通过多个平台检索近期讨论，并提供 X 检索引擎。上游 `d2c8949ad189`，MIT。 |
 | [x-twitter-scraper](skills/x-twitter-scraper/x-twitter-scraper/SKILL.md) | 第三方收录（[来源记录](skills/x-twitter-scraper/upstream/SOURCE.md)）。通过 Xquik 查询 X 数据，说明账户操作、授权与费用边界。上游 `3e69f1f1f45c`，MIT。 |
+| [x-research](skills/x-research/x-research/SKILL.md) | 第三方收录（[来源记录](skills/x-research/upstream/SOURCE.md)）。通过 X API 搜索近期帖子、追踪对话并整理带来源的研究简报。上游 `623cca7f41f2`，[MIT](skills/x-research/upstream/licenses/MIT.txt)。 |
 | [guizang-ppt-skill](skills/guizang-ppt-skill/guizang-ppt-skill/SKILL.md) | 第三方收录（[来源记录](skills/guizang-ppt-skill/upstream/SOURCE.md)）：生成单文件 HTML 横向翻页演示文稿，提供电子杂志和瑞士国际主义两种风格，含演讲者视图与静态校验脚本。上游 `op7418/guizang-ppt-skill` commit `93d21bf`，AGPL-3.0；原样保留，未安装，未运行。 |
 | [codex-ppt](skills/codex-ppt/codex-ppt/SKILL.md) | 第三方收录（[来源记录](skills/codex-ppt/upstream/SOURCE.md)）：把文章、报告、论文或大纲生成为风格统一的整页图片式 PPTX，内置 12 种风格说明，图片生成优先用宿主内置工具，脚本作为 API 回退。上游 `ningzimu/codex-ppt-skill` commit `941dcaf`（v0.6.0 之后），MIT；原样保留，未安装，未运行。 |
 | [image-to-editable-ppt](skills/image-to-editable-ppt/image-to-editable-ppt/SKILL.md) | 第三方收录（[来源记录](skills/image-to-editable-ppt/upstream/SOURCE.md)）：把幻灯片图片、PDF 或图片式 PPT/PPTX 重建为对象级可编辑的 PPTX，包内携带 `editppt` 命令行工具源码。上游 `ningzimu/image-to-editable-ppt-skill` commit `b7be494`（0.4.0 之后），MIT；原样保留，未安装，未运行。 |
