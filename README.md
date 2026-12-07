@@ -118,15 +118,19 @@ skills/
 │   └── output/                       # 本机创建检查证据
 ├── last30days/  # 第三方收录，MIT
 │   ├── last30days/  # 上游 Skill 包原文
+│   ├── adapters/last30days/  # 项目维护的同名核心入口
 │   └── upstream/  # 来源、文件清单、仓库级说明与许可
 ├── x-twitter-scraper/  # 第三方收录，MIT
 │   ├── x-twitter-scraper/  # 上游 Skill 包原文
+│   ├── adapters/x-twitter-scraper/  # 项目维护的同名显式入口
 │   └── upstream/  # 来源、文件清单、仓库级说明与许可
 ├── x-research/  # 第三方收录，MIT
 │   ├── x-research/  # 上游 Skill 包原文
+│   ├── adapters/x-research/  # 项目维护的同名显式入口
 │   └── upstream/  # 来源、文件清单与补充许可文本
 ├── x-scraper/  # 第三方收录，Apache-2.0
 │   ├── x-scraper/  # 上游 Skill 包原文
+│   ├── adapters/x-scraper/  # 项目维护的同名显式入口
 │   └── upstream/  # 来源、文件清单与补充许可文本
 ├── guizang-ppt-skill/                # 第三方收录，AGPL-3.0
 │   ├── guizang-ppt-skill/             # 上游仓库根原样：入口、README、references、assets、scripts、LICENSE
