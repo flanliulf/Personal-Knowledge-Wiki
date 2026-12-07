@@ -295,6 +295,10 @@ list_rules 只生成待检查清单，density 只提供统计，路径脚本只�
 
 源包从一次真实的修订过程提炼，已剥离该项目的客户名称、域名、库名、账号名和具体数值；按用户确认保留了公司和产品名称。创建检查记录保存在本机 `skills/delivery-tech-design-doc/output/revision-1.0.0/validation.md`，遵循 `.gitignore`。
 
+### 第三方研究与 X 数据技能（Third-Party Research and X Data Skills）
+
+项目通过相对软链接提供 [last30days](.agents/skills/last30days) 和 [x-twitter-scraper](.agents/skills/x-twitter-scraper) 两个 Codex 入口。Claude Code 对应链接仅保存在本机。链接可解析不代表已配置凭据、连接服务或通过真实调用验证。
+
 ### 第三方 PPT 技能（Third-Party PPT Skills）
 
 三个 Skill 均从上游原样收录，文件与上游对应 commit 的 blob 哈希逐一比对一致。它们不是本项目维护的源定义；入口和文档中写给 Agent 的指令（检查更新、安装依赖、写入用户级配置等）是被收录的内容，未经明确要求不执行。
