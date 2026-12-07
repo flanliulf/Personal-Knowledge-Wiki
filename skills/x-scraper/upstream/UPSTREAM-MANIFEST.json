@@ -1,0 +1,34 @@
+{
+  "repository": "https://github.com/apidojo-io/social-media-skills",
+  "commit": "50e2909dcad1033ac1ced8a9c2c3a77d401915a4",
+  "upstream_directory": "skills/x-scraper",
+  "archive_date": "2026-11-16",
+  "asset_name": "x-scraper",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "upstream_path": "skills/x-scraper/SKILL.md",
+      "sha256": "ce6959d59956ebc1b62c50e792f879a3ea7c1be2654055881ba59e1081cf760d"
+    }
+  ],
+  "upstream_documents": [
+    {
+      "path": "source/README.md",
+      "upstream_path": "README.md",
+      "sha256": "742ce21f7579340ad421b3f18911f8cd5fd4c0529a8763b605cd36ef77a8b0a3"
+    },
+    {
+      "path": "source/.claude-plugin/plugin.json",
+      "upstream_path": ".claude-plugin/plugin.json",
+      "sha256": "241c597aed73f73166cdd2b5be8eaa4af4f948129ad9e61f7f479788c589fc78"
+    }
+  ],
+  "supplemental_licenses": [
+    {
+      "path": "licenses/Apache-2.0.txt",
+      "source": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "retrieved": "2026-12-07"
+    }
+  ]
+}

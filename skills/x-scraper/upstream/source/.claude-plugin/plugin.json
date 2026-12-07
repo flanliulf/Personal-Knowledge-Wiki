@@ -1,0 +1,21 @@
+{
+  "name": "social-media-skills",
+  "version": "1.0.0",
+  "description": "Agent skills for scraping social media data at scale via Apify — X (Twitter), Instagram, and TikTok",
+  "author": {
+    "name": "Api Dojo",
+    "email": "apidojo10@gmail.com"
+  },
+  "homepage": "https://github.com/apidojo-io/social-media-skills",
+  "repository": "https://github.com/apidojo-io/social-media-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "social-media",
+    "scraping",
+    "twitter",
+    "instagram",
+    "tiktok",
+    "apify",
+    "data-extraction"
+  ]
+}
