@@ -19,7 +19,9 @@ from urllib.parse import urlsplit
 from uuid import uuid4
 
 PACKAGE = Path(__file__).resolve().parents[1]
-MANIFEST = '60b8d6ba32e6c09ef44146a000db4e5fee007ab51ee8d7414d2e5df2fc001763'
+VERSION = '1.1.0'
+MANIFEST = 'be544734a9aec5102312468ae62b6289f75b14076d48578add6452a207681974'
+LEGACY_MANIFEST = '60b8d6ba32e6c09ef44146a000db4e5fee007ab51ee8d7414d2e5df2fc001763'
 PIN = 'd2c8949ad189929c0423d3d67018ae1326fc6a31'
 PROFILE = re.compile(r'Default|Profile [0-9]+')
 HANDLE = re.compile(r'[A-Za-z0-9_]{1,15}')
@@ -31,11 +33,19 @@ class Failure(Exception):
 
 
 def dependencies(explicit):
-    root = Path(explicit).expanduser().resolve() if explicit else PACKAGE.parents[1] / 'X-last30days/X-last30days'
-    manifest = root / 'UPSTREAM-MANIFEST.json'
-    if not manifest.is_file() or hashlib.sha256(manifest.read_bytes()).hexdigest() != MANIFEST:
-        raise Failure('请指定 KnowledgeWiki 收录的 last30days 4.1.0 包根，版本清单不匹配')
-    entries = json.loads(manifest.read_text())['files']
+    root = Path(explicit).expanduser().resolve() if explicit else PACKAGE.parents[1] / 'last30days/last30days'
+    manifest = root.parent / 'upstream' / 'UPSTREAM-MANIFEST.json'
+    expected = MANIFEST
+    if explicit and not manifest.exists():
+        # 兼容独立安装的旧快照，仍须匹配原清单和全部文件。
+        manifest = root / 'UPSTREAM-MANIFEST.json'
+        expected = LEGACY_MANIFEST
+    if not manifest.is_file():
+        raise Failure('未找到 last30days 清单，请用 --engine-root 指定收录包的源目录')
+    data = manifest.read_bytes()
+    if hashlib.sha256(data).hexdigest() != expected:
+        raise Failure('last30days 4.1.0 版本清单不匹配')
+    entries = json.loads(data)['files']
     for item in entries:
         p = root / item['path']
         if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest() != item['sha256']:
@@ -299,7 +309,7 @@ def run(a):
     shown = (list(group[0] for group in groups.values()) +
              [p for group in groups.values() for p in group[1:]]) if a.mode == 'hot' else posts
     shown = shown[:a.limit]
-    manifest = {'version':'1.0.0','upstream':PIN,'mode':a.mode,'topic':topic,'status':status,
+    manifest = {'version':VERSION,'upstream':PIN,'mode':a.mode,'topic':topic,'status':status,
                 'doctor_backend':doctor,'days':a.days,'as_of':a.as_of.isoformat(),'range_from':raw.get('range_from'),
                 'range_to':raw.get('range_to'),'sampled_at':datetime.now(timezone.utc).isoformat(),
                 'eligible_posts':len(posts),'literal_leads':len(leads),'displayed':len(shown),'language_filter':a.language,

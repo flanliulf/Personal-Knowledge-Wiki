@@ -1,6 +1,10 @@
 # 依赖契约（Dependency Contract）
 
-源包调用 KnowledgeWiki 的 `X-last30days/X-last30days` 同级资产。独立安装时用 `--engine-root` 传入这份收录包的实际根目录。它须包含项目生成的 `UPSTREAM-MANIFEST.json`。脚本校验清单本身及清单内各文件的 SHA-256。
+默认从检索脚本所在包向上定位仓库的 `skills/last30days/last30days/`。独立安装时，用 `--engine-root` 传入含 `SKILL.md` 的这个内层目录，并保留同级的 `upstream/UPSTREAM-MANIFEST.json`。目录从脚本位置解析，显式相对路径从调用者的工作目录解析。
+
+脚本先核对清单的固定 SHA-256，再以源目录为根校验 `files` 中全部 187 个文件。清单中的 `upstream_documents` 供归档核验，仓库级说明和许可不参与引擎加载。仅显式指定旧快照且没有包外清单时，接受原固定哈希的包内清单并校验全部 188 项。清单不符或文件缺失、被改动时停止，不能降级到未校验的引擎。
+
+升级时先按上游 Git 文件树核对来源和文件，再同步清单、脚本中的 `PIN` 与 `MANIFEST`，复测默认及显式路径和拒绝用例。
 
 固定上游为 [last30days-skill 4.1.0 源码](https://github.com/mvanhorn/last30days-skill/tree/d2c8949ad189929c0423d3d67018ae1326fc6a31/skills/last30days)。版本更新时复核以下接口。
 

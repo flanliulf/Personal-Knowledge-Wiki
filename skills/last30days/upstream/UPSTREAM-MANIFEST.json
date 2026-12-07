@@ -1,0 +1,976 @@
+{
+  "repository": "https://github.com/mvanhorn/last30days-skill",
+  "commit": "d2c8949ad189929c0423d3d67018ae1326fc6a31",
+  "upstream_directory": "skills/last30days",
+  "archive_date": "2026-11-16",
+  "asset_name": "last30days",
+  "files": [
+    {
+      "path": ".skillignore",
+      "upstream_path": "skills/last30days/.skillignore",
+      "sha256": "4ddc76c5b0f26f3f319d2f72dd4a09967542540c54ba1d1f93603e3642e3f560"
+    },
+    {
+      "path": "SKILL.md",
+      "upstream_path": "skills/last30days/SKILL.md",
+      "sha256": "57a92c36f66db95ad7209fd6ae8144cd0e67ceb2f17cef3eac8bb64f467326f6"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "upstream_path": "skills/last30days/agents/openai.yaml",
+      "sha256": "f46e7f09d3118dee7324ac165391ccb7ffe55323d1d75304e34062017913939c"
+    },
+    {
+      "path": "assets/aging-portrait.jpeg",
+      "upstream_path": "skills/last30days/assets/aging-portrait.jpeg",
+      "sha256": "92704fa189ea77fb5397c39326a2155bcfb4ca4f0baf577191a49cff5db277cc"
+    },
+    {
+      "path": "assets/claude-code-rap.mp3",
+      "upstream_path": "skills/last30days/assets/claude-code-rap.mp3",
+      "sha256": "d85ef20d37a067d645bc80b7179fd09644d6c42c8c85dbdc84bb877fbd051d10"
+    },
+    {
+      "path": "assets/dog-as-human.png",
+      "upstream_path": "skills/last30days/assets/dog-as-human.png",
+      "sha256": "0c5ad876c2c1d763d0774d36b6ab8e2d8ebeb113719d016b67f612b52fa76938"
+    },
+    {
+      "path": "assets/dog-original.jpeg",
+      "upstream_path": "skills/last30days/assets/dog-original.jpeg",
+      "sha256": "82334a40c9fe72e5e5394e6b693b37a252db1f646531e0ac8ea54a77e952863a"
+    },
+    {
+      "path": "assets/swimmom-mockup.jpeg",
+      "upstream_path": "skills/last30days/assets/swimmom-mockup.jpeg",
+      "sha256": "f112cae725cc181192fb2cdcb6741d8a295b05609e50fc440d946c127681c751"
+    },
+    {
+      "path": "references/agent-mode.md",
+      "upstream_path": "skills/last30days/references/agent-mode.md",
+      "sha256": "72fd3e5772c9113a936084bbdf13e503c52231f46bfbababef90adc4e1e8118b"
+    },
+    {
+      "path": "references/category-peers.md",
+      "upstream_path": "skills/last30days/references/category-peers.md",
+      "sha256": "a973e60f03ed242e769767b24c85c6a1fe412bc853796ada75f25eab68152bd0"
+    },
+    {
+      "path": "references/comparison.md",
+      "upstream_path": "skills/last30days/references/comparison.md",
+      "sha256": "28537ca17e49526d6811eaa41d647ed86786d0ec1a0ab1590b028e89400e9cc6"
+    },
+    {
+      "path": "references/competitors.md",
+      "upstream_path": "skills/last30days/references/competitors.md",
+      "sha256": "4fa74d57ae7bda234303fce9e48491baf1f08af49d07528c04663bd43c3d494e"
+    },
+    {
+      "path": "references/discovery.md",
+      "upstream_path": "skills/last30days/references/discovery.md",
+      "sha256": "add4aa7763ec20c4249b259e7e1714e720ce0e6aa1f1c4ef1ddb1a269f549726"
+    },
+    {
+      "path": "references/followups.md",
+      "upstream_path": "skills/last30days/references/followups.md",
+      "sha256": "e3fac96a65ad776780c839cb2a38867545a1be53a3c5cd66dcc306f0382f88c6"
+    },
+    {
+      "path": "references/grok-bot-x.md",
+      "upstream_path": "skills/last30days/references/grok-bot-x.md",
+      "sha256": "42096064936b16a3e31b529e4308fd972d44a03950d46810d3754e463446e701"
+    },
+    {
+      "path": "references/hiring-signals.md",
+      "upstream_path": "skills/last30days/references/hiring-signals.md",
+      "sha256": "0f15a1c99cb1c08cde2c6a8c9d5993d878fb5f31bb9434bf5f73e596dd40777e"
+    },
+    {
+      "path": "references/library-queue.md",
+      "upstream_path": "skills/last30days/references/library-queue.md",
+      "sha256": "afa78974a77896fa6ba3fd8457f116b5ee73252b4f2cf86107edb5bd5afe6b79"
+    },
+    {
+      "path": "references/patent-signals.md",
+      "upstream_path": "skills/last30days/references/patent-signals.md",
+      "sha256": "7b6360147fd7a8670ada697c5feb144970752e043eec62236b7ba09527977191"
+    },
+    {
+      "path": "references/recommendations.md",
+      "upstream_path": "skills/last30days/references/recommendations.md",
+      "sha256": "c32213bdb6c39689795be0727301e5773ce13bee7679f7f1dfc991347c7219e0"
+    },
+    {
+      "path": "references/reddit-session.md",
+      "upstream_path": "skills/last30days/references/reddit-session.md",
+      "sha256": "0800b22c271f4139eaed953efd3f505bc35d7275cd7729a8a736fb4bb56a893d"
+    },
+    {
+      "path": "references/research-runbook.md",
+      "upstream_path": "skills/last30days/references/research-runbook.md",
+      "sha256": "a1f9f3062d73d3b879fef60f96ac5f50e4473fd61aafb3492bd5a75da025a034"
+    },
+    {
+      "path": "references/runtime.md",
+      "upstream_path": "skills/last30days/references/runtime.md",
+      "sha256": "8d83f7569dcafb804b8488fca3d0edcb44d9c2418d2e87eef5989fc3f0bb0367"
+    },
+    {
+      "path": "references/save-html-brief.md",
+      "upstream_path": "skills/last30days/references/save-html-brief.md",
+      "sha256": "0d5d0665a4c7c9d86411220f521e0140137887357288e75994617996b75716a1"
+    },
+    {
+      "path": "references/setup-wizard.md",
+      "upstream_path": "skills/last30days/references/setup-wizard.md",
+      "sha256": "4b43639d52708e5b4587060264aaa3da1119f4dfc2faf29eb44f2520be43a675"
+    },
+    {
+      "path": "references/synthesis.md",
+      "upstream_path": "skills/last30days/references/synthesis.md",
+      "sha256": "91311a7574aa3b10c3e4a78c5f34b8bb3aeb0a8f96ede6502963d462529cfbdf"
+    },
+    {
+      "path": "scripts/box_chrome_login.py",
+      "upstream_path": "skills/last30days/scripts/box_chrome_login.py",
+      "sha256": "62fce18be22d69909c9df420eb300314d45256d50f02cdc322da252515ee1311"
+    },
+    {
+      "path": "scripts/briefing.py",
+      "upstream_path": "skills/last30days/scripts/briefing.py",
+      "sha256": "dadb2c0c073f1084436ea9dc07fbbc331b093cf879697e4eb17a9e8212b3f8f9"
+    },
+    {
+      "path": "scripts/build-skill.sh",
+      "upstream_path": "skills/last30days/scripts/build-skill.sh",
+      "sha256": "4cca2468149ae1d807a1e84d6f7bd8cdb82fbea6042fa52842ef606f4224e3b9"
+    },
+    {
+      "path": "scripts/compare.sh",
+      "upstream_path": "skills/last30days/scripts/compare.sh",
+      "sha256": "88e7100c6c6759a811521155cb4664ae8b0886eb0b455072c4df2b34a8d46c12"
+    },
+    {
+      "path": "scripts/evaluate_search_quality.py",
+      "upstream_path": "skills/last30days/scripts/evaluate_search_quality.py",
+      "sha256": "c5da0e2fcd4feaa14fcc998f01b427094047de1f2fa8ccb820111db202a8e1de"
+    },
+    {
+      "path": "scripts/last30days.py",
+      "upstream_path": "skills/last30days/scripts/last30days.py",
+      "sha256": "57012a3b68fe40df44a1bab8538bddb6aa910106f5557f71d4b838054bbe4d05"
+    },
+    {
+      "path": "scripts/lib/__init__.py",
+      "upstream_path": "skills/last30days/scripts/lib/__init__.py",
+      "sha256": "3fb925405f898201188f9b5eea04e214ea8c8a64643397fd727f08ffeea234d9"
+    },
+    {
+      "path": "scripts/lib/agentcookie.py",
+      "upstream_path": "skills/last30days/scripts/lib/agentcookie.py",
+      "sha256": "39b92615333729574f8cdd39c8a23e3b1f22647a8c1b5135da20369279153dd7"
+    },
+    {
+      "path": "scripts/lib/amazon.py",
+      "upstream_path": "skills/last30days/scripts/lib/amazon.py",
+      "sha256": "a0c23ff15b96dc35ce34d01a0fb347e351b53bbb501e09286f1334fc79ddc2a0"
+    },
+    {
+      "path": "scripts/lib/arxiv.py",
+      "upstream_path": "skills/last30days/scripts/lib/arxiv.py",
+      "sha256": "f16b089906833d6c8e5f9458febeced48c87a360efba1eb87c7633c5eda89de3"
+    },
+    {
+      "path": "scripts/lib/backends.py",
+      "upstream_path": "skills/last30days/scripts/lib/backends.py",
+      "sha256": "e7b46fa1f3696269ba5243a6bd19ca20089b34c4639412e172f1d67fe9c83001"
+    },
+    {
+      "path": "scripts/lib/bird_x.py",
+      "upstream_path": "skills/last30days/scripts/lib/bird_x.py",
+      "sha256": "c90b0b34321fbd46277b0151dfc6fdb003feacebcfd3f3ca6e45532e686f805a"
+    },
+    {
+      "path": "scripts/lib/bluesky.py",
+      "upstream_path": "skills/last30days/scripts/lib/bluesky.py",
+      "sha256": "7c9b0095b108499824cee27e673ddb9984fde0e9446dfb64b653e046c9fc2d7d"
+    },
+    {
+      "path": "scripts/lib/bounded_get.py",
+      "upstream_path": "skills/last30days/scripts/lib/bounded_get.py",
+      "sha256": "f994ec7f44120eb15f7d9c5dc090ef4c2f486d59cae9316c387c884071071627"
+    },
+    {
+      "path": "scripts/lib/brightdata.py",
+      "upstream_path": "skills/last30days/scripts/lib/brightdata.py",
+      "sha256": "b7b63d949a40073dca1b7cdd150326abc95060dd470c80b037a3edaea6068c37"
+    },
+    {
+      "path": "scripts/lib/categories.py",
+      "upstream_path": "skills/last30days/scripts/lib/categories.py",
+      "sha256": "49f6ceb48912b9395a494d392746a3495988a0605db90c4861b6ae45ef73dc36"
+    },
+    {
+      "path": "scripts/lib/chrome_cdp.py",
+      "upstream_path": "skills/last30days/scripts/lib/chrome_cdp.py",
+      "sha256": "e45955975fb196cb51845cbb17bec18cbbf00622fede5bbd43fe1a138b4a5094"
+    },
+    {
+      "path": "scripts/lib/chrome_cookies.py",
+      "upstream_path": "skills/last30days/scripts/lib/chrome_cookies.py",
+      "sha256": "16da9ecf11f93477aedc5fc3b54a88709c5c7e4a99bf00979c831d7ad4477fd5"
+    },
+    {
+      "path": "scripts/lib/cjk.py",
+      "upstream_path": "skills/last30days/scripts/lib/cjk.py",
+      "sha256": "92279dd6d6643b1d4e95793f23e082579c18392114ee19b27a3cdb48cb67d890"
+    },
+    {
+      "path": "scripts/lib/cluster.py",
+      "upstream_path": "skills/last30days/scripts/lib/cluster.py",
+      "sha256": "c141ad3974cd8fce9d895f32c905b14156695c8dba1d021c4b7b4fc99b677174"
+    },
+    {
+      "path": "scripts/lib/cluster_diversity.py",
+      "upstream_path": "skills/last30days/scripts/lib/cluster_diversity.py",
+      "sha256": "57423de07b1516f190339f7b98015c5997960358b455ef227c13b1e6db541e2d"
+    },
+    {
+      "path": "scripts/lib/company_names.py",
+      "upstream_path": "skills/last30days/scripts/lib/company_names.py",
+      "sha256": "f2ff75e47826693677a328d0fff65d2e81861f019be0ef9485017c2f3aa42ec2"
+    },
+    {
+      "path": "scripts/lib/company_resolve.py",
+      "upstream_path": "skills/last30days/scripts/lib/company_resolve.py",
+      "sha256": "0a728d59f967feec078f1564007600bf371cdcae404350da4497f003c5ee1501"
+    },
+    {
+      "path": "scripts/lib/competitors.py",
+      "upstream_path": "skills/last30days/scripts/lib/competitors.py",
+      "sha256": "8c77edd2af77944ae7d578679a1f11f0eadbc74e0d4485db70473335587b25bc"
+    },
+    {
+      "path": "scripts/lib/cookie_extract.py",
+      "upstream_path": "skills/last30days/scripts/lib/cookie_extract.py",
+      "sha256": "25330a1e94df529e5711f94bfcf0e6880b28de277c3ef37ba2e5a822f42c5f49"
+    },
+    {
+      "path": "scripts/lib/cookie_paths.py",
+      "upstream_path": "skills/last30days/scripts/lib/cookie_paths.py",
+      "sha256": "dd2d36cf9335b22a4db36294995a07e4cfb36b6c4ab2a7088e739bb8d4a47857"
+    },
+    {
+      "path": "scripts/lib/corpus.py",
+      "upstream_path": "skills/last30days/scripts/lib/corpus.py",
+      "sha256": "f19f17f246bebf8663ed61289cb1b6143eb7cbac7254a630c93bd17d3345c053"
+    },
+    {
+      "path": "scripts/lib/dates.py",
+      "upstream_path": "skills/last30days/scripts/lib/dates.py",
+      "sha256": "c40b02b2433e8bb85a802885d6ff733c748fc761527d47d29c625866f1d9c217"
+    },
+    {
+      "path": "scripts/lib/dedupe.py",
+      "upstream_path": "skills/last30days/scripts/lib/dedupe.py",
+      "sha256": "f089918c3a118a0099ea572cb33725bfa15584d1b0e37cb1081c2440085c7d36"
+    },
+    {
+      "path": "scripts/lib/devto.py",
+      "upstream_path": "skills/last30days/scripts/lib/devto.py",
+      "sha256": "054cab9ded966dd4ceb43b0c95abad637103c938b296b0e88adf1b329d2f3300"
+    },
+    {
+      "path": "scripts/lib/digg.py",
+      "upstream_path": "skills/last30days/scripts/lib/digg.py",
+      "sha256": "d5c541eda5455809209a9ef6e7cafc4c23136145b92c1e4a57b0c60b5aba238c"
+    },
+    {
+      "path": "scripts/lib/discovery_handoff.py",
+      "upstream_path": "skills/last30days/scripts/lib/discovery_handoff.py",
+      "sha256": "cf3a8ce245bdfaac98d03a6238f1845cf754e2d38a36c27e6d67a0579872e34a"
+    },
+    {
+      "path": "scripts/lib/doctor.py",
+      "upstream_path": "skills/last30days/scripts/lib/doctor.py",
+      "sha256": "dae9684e970a65f1998763574e10e70afcc7bfdc59a518bfd46bce998fa59f3d"
+    },
+    {
+      "path": "scripts/lib/dripstack.py",
+      "upstream_path": "skills/last30days/scripts/lib/dripstack.py",
+      "sha256": "1a9fb0c84fc811c7b2419f007b63edda19732a3ac1d7519175d0f8f3de9c4d16"
+    },
+    {
+      "path": "scripts/lib/entity_extract.py",
+      "upstream_path": "skills/last30days/scripts/lib/entity_extract.py",
+      "sha256": "beef10b22a82860dfd2ca1b177d59b23192849b31403047c9e29e42214aa692b"
+    },
+    {
+      "path": "scripts/lib/env.py",
+      "upstream_path": "skills/last30days/scripts/lib/env.py",
+      "sha256": "6f6d1bd7d8a7b57744a6b735c84d5745cf3d9e4a5be572a118cdf41d2d5abd6b"
+    },
+    {
+      "path": "scripts/lib/fanout.py",
+      "upstream_path": "skills/last30days/scripts/lib/fanout.py",
+      "sha256": "f5ecc513fdc7b6db21f086174716793476ede51b8e4bea86e7709465f2d9cdce"
+    },
+    {
+      "path": "scripts/lib/feed.py",
+      "upstream_path": "skills/last30days/scripts/lib/feed.py",
+      "sha256": "9bf0a9d2862851121dc7d3642cec6fc6d64627ede5f47d363a935c239858718e"
+    },
+    {
+      "path": "scripts/lib/fetch_memo.py",
+      "upstream_path": "skills/last30days/scripts/lib/fetch_memo.py",
+      "sha256": "aeb136e654736b7154307ae79a3bbacb8372d73b07c36df22cf19c4adb9ad723"
+    },
+    {
+      "path": "scripts/lib/freshness.py",
+      "upstream_path": "skills/last30days/scripts/lib/freshness.py",
+      "sha256": "4ce53f99c33af91db096e24e1062aca0245561a7d49711aa1909195e130140c1"
+    },
+    {
+      "path": "scripts/lib/fusion.py",
+      "upstream_path": "skills/last30days/scripts/lib/fusion.py",
+      "sha256": "99b4a2968aa7aa6dee911605a70a5dfcf71e9e67e143fbed457b8f972334f983"
+    },
+    {
+      "path": "scripts/lib/github.py",
+      "upstream_path": "skills/last30days/scripts/lib/github.py",
+      "sha256": "21d14e0026ef0cd1417cbd3bf9f4fe392e54db9aebee96edfb3f0f14e3cbe042"
+    },
+    {
+      "path": "scripts/lib/grok_audit.py",
+      "upstream_path": "skills/last30days/scripts/lib/grok_audit.py",
+      "sha256": "b75a2605364ecd660e3006c3b1af7b0ca20eb9b1e09d141a696245cd9341682d"
+    },
+    {
+      "path": "scripts/lib/grok_x.py",
+      "upstream_path": "skills/last30days/scripts/lib/grok_x.py",
+      "sha256": "28aa71d96d61af84374c2529f741ddac522ee5cdfbe8b779595f864bb29b3d8b"
+    },
+    {
+      "path": "scripts/lib/grounding.py",
+      "upstream_path": "skills/last30days/scripts/lib/grounding.py",
+      "sha256": "87f914d6e1409613e6d301271e1fc58ecb03136cfc202b3e9ff5cd20e3743b88"
+    },
+    {
+      "path": "scripts/lib/hackernews.py",
+      "upstream_path": "skills/last30days/scripts/lib/hackernews.py",
+      "sha256": "bd3f8257b76dfb18142e92c56a681f325031d9ff3006c3aac162eb88fa8569da"
+    },
+    {
+      "path": "scripts/lib/health.py",
+      "upstream_path": "skills/last30days/scripts/lib/health.py",
+      "sha256": "a5c35554cacd1c9b24fe154d77e9b45993ab9041f94be025276be7794f909d6e"
+    },
+    {
+      "path": "scripts/lib/hiring_signals.py",
+      "upstream_path": "skills/last30days/scripts/lib/hiring_signals.py",
+      "sha256": "28ea3994171dfbb16fdb5bc43ba3412e9ab205a3f7081ad62555bdb3083d2c04"
+    },
+    {
+      "path": "scripts/lib/hosted.py",
+      "upstream_path": "skills/last30days/scripts/lib/hosted.py",
+      "sha256": "715494725adb7097b8a063a15689835c0808a714d9c23c5ecee168c66d5f1713"
+    },
+    {
+      "path": "scripts/lib/html_publish.py",
+      "upstream_path": "skills/last30days/scripts/lib/html_publish.py",
+      "sha256": "cccf0115c6250d68372667c3fb3163c5469dff7cfafce6cf36713aaddbbe5d27"
+    },
+    {
+      "path": "scripts/lib/html_render.py",
+      "upstream_path": "skills/last30days/scripts/lib/html_render.py",
+      "sha256": "14e9662f514a12c1937e1414ad2564af275c96dea27edb5044fe47769838b100"
+    },
+    {
+      "path": "scripts/lib/http.py",
+      "upstream_path": "skills/last30days/scripts/lib/http.py",
+      "sha256": "f686215444cab526bc94354d5c4b882c227e8cff455f8d8ca6d47f69b6e8878b"
+    },
+    {
+      "path": "scripts/lib/instagram.py",
+      "upstream_path": "skills/last30days/scripts/lib/instagram.py",
+      "sha256": "7ea00fd1b0a4556dcf8ab032e42581f017d3d8de2ef424fccc7721729ec97187"
+    },
+    {
+      "path": "scripts/lib/job_boards/__init__.py",
+      "upstream_path": "skills/last30days/scripts/lib/job_boards/__init__.py",
+      "sha256": "c11873e231229b52ba84476318dc3cfa93ad7f2f46c5ce62da06344e95d40831"
+    },
+    {
+      "path": "scripts/lib/job_boards/detect.py",
+      "upstream_path": "skills/last30days/scripts/lib/job_boards/detect.py",
+      "sha256": "427d969c45754a6382818b6146eb1982c7986502d1f3fabfceeb73967c4aa424"
+    },
+    {
+      "path": "scripts/lib/job_boards/google.py",
+      "upstream_path": "skills/last30days/scripts/lib/job_boards/google.py",
+      "sha256": "55ec27872053359e272d19cc35d3323ae4ca31598b7e72c93bb5e24239d40941"
+    },
+    {
+      "path": "scripts/lib/job_boards/ibm.py",
+      "upstream_path": "skills/last30days/scripts/lib/job_boards/ibm.py",
+      "sha256": "3b7dd0a92738c4092be474f4b6f4a83917b02b4b5eccfd305ff69427c4459dce"
+    },
+    {
+      "path": "scripts/lib/job_boards/jibe.py",
+      "upstream_path": "skills/last30days/scripts/lib/job_boards/jibe.py",
+      "sha256": "842885acf9b250627f28df5d5521a981ec3b57b856b3a375894136dc413a6d64"
+    },
+    {
+      "path": "scripts/lib/job_boards/oracle.py",
+      "upstream_path": "skills/last30days/scripts/lib/job_boards/oracle.py",
+      "sha256": "7a53b2aad17311e1f38e9df3dc7114753aaf2be92c58eb14a85bf72c889d5c64"
+    },
+    {
+      "path": "scripts/lib/job_boards/phenom.py",
+      "upstream_path": "skills/last30days/scripts/lib/job_boards/phenom.py",
+      "sha256": "457d53abdd436a8437f8c827e29083942de3fa555b21684eaf813db977ca805d"
+    },
+    {
+      "path": "scripts/lib/job_boards/robots.py",
+      "upstream_path": "skills/last30days/scripts/lib/job_boards/robots.py",
+      "sha256": "09de2778ef12563fa3b502b4823240c693f9207be7806cc716d3ae1ffdde99f2"
+    },
+    {
+      "path": "scripts/lib/job_boards/sitemap.py",
+      "upstream_path": "skills/last30days/scripts/lib/job_boards/sitemap.py",
+      "sha256": "2bf0c37befef161fff985f4d9cac1bfd87998367fadeaa2e3cc268f84033d8c1"
+    },
+    {
+      "path": "scripts/lib/job_boards/talentbrew.py",
+      "upstream_path": "skills/last30days/scripts/lib/job_boards/talentbrew.py",
+      "sha256": "6f314ecc2316a52d6f57f285fdc85f509be33cdbc474c4fe05515bcb6be042df"
+    },
+    {
+      "path": "scripts/lib/job_boilerplate.py",
+      "upstream_path": "skills/last30days/scripts/lib/job_boilerplate.py",
+      "sha256": "9eb3766dd0aec1ce3a7c1020eb2debb6a57c47b3348ae80613c11c089f075103"
+    },
+    {
+      "path": "scripts/lib/jobs.py",
+      "upstream_path": "skills/last30days/scripts/lib/jobs.py",
+      "sha256": "0d95ee900d686c2f115318bfc4123626c41d4bcfe3f0a330992b5cdfc15eaf33"
+    },
+    {
+      "path": "scripts/lib/jobs_digest.py",
+      "upstream_path": "skills/last30days/scripts/lib/jobs_digest.py",
+      "sha256": "c8b38ae3af0e009799122fe38ac8ed282766e01dc6c15cbdc38bb8e6d4e71cc8"
+    },
+    {
+      "path": "scripts/lib/library.py",
+      "upstream_path": "skills/last30days/scripts/lib/library.py",
+      "sha256": "164b353536fc19dc2b7b6bb8528db31f4bb3fd87fe0007c679a1a357e40d31d0"
+    },
+    {
+      "path": "scripts/lib/library_index.py",
+      "upstream_path": "skills/last30days/scripts/lib/library_index.py",
+      "sha256": "aec704ed09fdbb2b7225756f2f7b6ed2d3a91bb7cf7f6c4859038716405ee222"
+    },
+    {
+      "path": "scripts/lib/linkedin.py",
+      "upstream_path": "skills/last30days/scripts/lib/linkedin.py",
+      "sha256": "5885297c6a6bc9341b1d9dacf37b88f33a2e5aad87d84bb2d7216a646060c880"
+    },
+    {
+      "path": "scripts/lib/log.py",
+      "upstream_path": "skills/last30days/scripts/lib/log.py",
+      "sha256": "93ca3211f50076840ab221a318219d05f6ab638c6ecbe3f8ff0dfa9b203e85b9"
+    },
+    {
+      "path": "scripts/lib/meta_ads.py",
+      "upstream_path": "skills/last30days/scripts/lib/meta_ads.py",
+      "sha256": "767389c18109131511411b537bb9e7cf59352dc5758a64e7a97ff91c9f2d7979"
+    },
+    {
+      "path": "scripts/lib/normalize.py",
+      "upstream_path": "skills/last30days/scripts/lib/normalize.py",
+      "sha256": "699937fcef42582a7a8c3313595cbb000733c61409a756589ac66ed5443af906"
+    },
+    {
+      "path": "scripts/lib/parallel_mcp.py",
+      "upstream_path": "skills/last30days/scripts/lib/parallel_mcp.py",
+      "sha256": "d15d484a6fb4f6a70edbdb7e0264684c39c9529ea9bd7f137b3572679c274b48"
+    },
+    {
+      "path": "scripts/lib/patent_digest.py",
+      "upstream_path": "skills/last30days/scripts/lib/patent_digest.py",
+      "sha256": "c2881de120175dc22c0641c4c15ff081f4e6681c7af69d563334b55eecacd693"
+    },
+    {
+      "path": "scripts/lib/patents.py",
+      "upstream_path": "skills/last30days/scripts/lib/patents.py",
+      "sha256": "f51fd2c8a1f7088f3fbb61583238a58dd8f70ed45e0119c0331e3bfd20d6dc9b"
+    },
+    {
+      "path": "scripts/lib/permission_preflight.py",
+      "upstream_path": "skills/last30days/scripts/lib/permission_preflight.py",
+      "sha256": "57f2ca8e1e8c4992692ef92d2f0056d75609cc89422b2d970fdda7e0834bf7f5"
+    },
+    {
+      "path": "scripts/lib/perplexity.py",
+      "upstream_path": "skills/last30days/scripts/lib/perplexity.py",
+      "sha256": "ae658bd4948a173ca2965e6a3b1bc419383be4d036105e9eac1d2ce892440941"
+    },
+    {
+      "path": "scripts/lib/pinterest.py",
+      "upstream_path": "skills/last30days/scripts/lib/pinterest.py",
+      "sha256": "75c5098b298dadbeeb82d78ea988200ea8354834b02f0c57ea4e6a58da886b13"
+    },
+    {
+      "path": "scripts/lib/pipeline.py",
+      "upstream_path": "skills/last30days/scripts/lib/pipeline.py",
+      "sha256": "79924c4470debcc492840b12123d7bde14eed80ec32f14d4e76c8705b08aa05f"
+    },
+    {
+      "path": "scripts/lib/planner.py",
+      "upstream_path": "skills/last30days/scripts/lib/planner.py",
+      "sha256": "7ffff6589c9114fe44486656f377d1a7829d3efbcbcd3ecbb76c221c7baa899d"
+    },
+    {
+      "path": "scripts/lib/polymarket.py",
+      "upstream_path": "skills/last30days/scripts/lib/polymarket.py",
+      "sha256": "96df9f318418ffed768bd678c4f3cba20f4c6c03a6df066498cb3681aa84ce31"
+    },
+    {
+      "path": "scripts/lib/preflight.py",
+      "upstream_path": "skills/last30days/scripts/lib/preflight.py",
+      "sha256": "0fafa53bc63a44ad4525d99d6bb37080b0693e2d45265ce36af09b4a0e9b2c9b"
+    },
+    {
+      "path": "scripts/lib/prescriptions.py",
+      "upstream_path": "skills/last30days/scripts/lib/prescriptions.py",
+      "sha256": "dc60230680c18f32f7a463cbc2830aa58c6d985daf944b4dafa68f2f4d4d1c86"
+    },
+    {
+      "path": "scripts/lib/private_files.py",
+      "upstream_path": "skills/last30days/scripts/lib/private_files.py",
+      "sha256": "747913b70a70bc8c53906ce2b3a87445f0e3bb5f82d0e2a15c53239a81dc8f7f"
+    },
+    {
+      "path": "scripts/lib/providers.py",
+      "upstream_path": "skills/last30days/scripts/lib/providers.py",
+      "sha256": "f8fd51fec4bb3b5dc00555b7bb32d6241283790c4acf65338e4ccd1e32562e4d"
+    },
+    {
+      "path": "scripts/lib/quality_nudge.py",
+      "upstream_path": "skills/last30days/scripts/lib/quality_nudge.py",
+      "sha256": "e1997997996ef2a52945c674e559c79d2328025382f6572e81ebaec04e3aabab"
+    },
+    {
+      "path": "scripts/lib/query.py",
+      "upstream_path": "skills/last30days/scripts/lib/query.py",
+      "sha256": "91fc86470f31a4faa6089b5b2e6599aa038c12eb7e717082f92dbbdf49c47bda"
+    },
+    {
+      "path": "scripts/lib/reddit.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit.py",
+      "sha256": "d4a61b46dc0ecadb08adeb6c9eb1d7eabedccbd16f22e3c73bf08ae8c2582c4c"
+    },
+    {
+      "path": "scripts/lib/reddit_arctic.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_arctic.py",
+      "sha256": "572d7c1b6f36d344a2a675ffd1b69f3bc9cd683fa6aba8c84e5e54aae2ca6dff"
+    },
+    {
+      "path": "scripts/lib/reddit_discover.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_discover.py",
+      "sha256": "de76ad445ac2a9c2a1fc0cee336366d8414c46993b75502e176c04e4cfeaacd1"
+    },
+    {
+      "path": "scripts/lib/reddit_enrich.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_enrich.py",
+      "sha256": "b0c34aa602432541ba464dee287075ddb5c53d2b170ce3b8e75ba40ecfa7cb7b"
+    },
+    {
+      "path": "scripts/lib/reddit_envelope.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_envelope.py",
+      "sha256": "694250339e628b20130998bfd3eb38d97cd011faf0dbb6b2c8ba50a4f893a1f7"
+    },
+    {
+      "path": "scripts/lib/reddit_health.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_health.py",
+      "sha256": "c21d8d207488411363f9d41fc8b56b0c305add6fb122b157b40ca5611dde59fd"
+    },
+    {
+      "path": "scripts/lib/reddit_hydrate.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_hydrate.py",
+      "sha256": "085a3a59a056b34e0b082a4d8e03ca56d33df17b0288e2d08216838139400165"
+    },
+    {
+      "path": "scripts/lib/reddit_keyless.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_keyless.py",
+      "sha256": "3d2bcfd76ab1b5f4e66c1fe05389d92a437354b854f31b6ca2137d5e5bde15a8"
+    },
+    {
+      "path": "scripts/lib/reddit_listing.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_listing.py",
+      "sha256": "f01b082683623a4c6e4b54060a5b5886d20cffbc2f4ccf947ba51e56c0d7c368"
+    },
+    {
+      "path": "scripts/lib/reddit_public.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_public.py",
+      "sha256": "cbe4c4b65ba3e0476ea295a4cb15946e3402219172158a83870a45bff9216ae6"
+    },
+    {
+      "path": "scripts/lib/reddit_refs.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_refs.py",
+      "sha256": "e4142efac405104aae22d12eb329158b4b9eecc53bb3dba1cca94d289155d2c3"
+    },
+    {
+      "path": "scripts/lib/reddit_search.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_search.py",
+      "sha256": "6a8b38f1b271b8fa5855e584cfcf9f8e42129bf8e795f44927a809b18d1eaece"
+    },
+    {
+      "path": "scripts/lib/reddit_session.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_session.py",
+      "sha256": "891f624fbf3e279b9af9be353b9f327cb8302342b952cca27cd5eac70e1de8ec"
+    },
+    {
+      "path": "scripts/lib/reddit_shreddit.py",
+      "upstream_path": "skills/last30days/scripts/lib/reddit_shreddit.py",
+      "sha256": "507c67def1fc9e230cbca2e483716248dfe84b39790bffae64f126f43a4600a5"
+    },
+    {
+      "path": "scripts/lib/registers.py",
+      "upstream_path": "skills/last30days/scripts/lib/registers.py",
+      "sha256": "49550b51774f11aae757ae46546a0d957d77c5876067015a7e01692909d4bfee"
+    },
+    {
+      "path": "scripts/lib/relevance.py",
+      "upstream_path": "skills/last30days/scripts/lib/relevance.py",
+      "sha256": "4a5305be75dcd8c912e101e26c5d650e541f0b2e2bcba6cfe84036aaa59b6057"
+    },
+    {
+      "path": "scripts/lib/render.py",
+      "upstream_path": "skills/last30days/scripts/lib/render.py",
+      "sha256": "d541ab7d9c8b620bd42858b7d5d63f24d819298e1bdb34aabc2cd669f853a0de"
+    },
+    {
+      "path": "scripts/lib/report_checklist.py",
+      "upstream_path": "skills/last30days/scripts/lib/report_checklist.py",
+      "sha256": "e3b8b61643fab94bac075fb79360694242dd557a2eb1c02e5c5803497a48a4b2"
+    },
+    {
+      "path": "scripts/lib/rerank.py",
+      "upstream_path": "skills/last30days/scripts/lib/rerank.py",
+      "sha256": "c2f6886f706dcc5fff2dfbadb883d635d46f739116d6148aa01f1f3ee8155614"
+    },
+    {
+      "path": "scripts/lib/resolve.py",
+      "upstream_path": "skills/last30days/scripts/lib/resolve.py",
+      "sha256": "049f7ebd754fa57f6f76aea39e02d91e9b70235d0c48e2222d515129e54694f3"
+    },
+    {
+      "path": "scripts/lib/safari_cookies.py",
+      "upstream_path": "skills/last30days/scripts/lib/safari_cookies.py",
+      "sha256": "6920ee3c6dac1af26f79099ce2278c1e62525c8700cde30d7e965e254f91c682"
+    },
+    {
+      "path": "scripts/lib/schema.py",
+      "upstream_path": "skills/last30days/scripts/lib/schema.py",
+      "sha256": "bff26d223e7c841c7ba3e980e46ebead8c2bbd2c303f709c4cfffc514789c9b3"
+    },
+    {
+      "path": "scripts/lib/setup_wizard.py",
+      "upstream_path": "skills/last30days/scripts/lib/setup_wizard.py",
+      "sha256": "70ae04edf66c41aeeffe86c7c94bfc7dc2ca1d54ceadf693707977cada093a85"
+    },
+    {
+      "path": "scripts/lib/signals.py",
+      "upstream_path": "skills/last30days/scripts/lib/signals.py",
+      "sha256": "4ab1c05509ee3bacb63b0e14422c9c374a0a716d2a10ecf0af1623a2aadd0b25"
+    },
+    {
+      "path": "scripts/lib/skill_meta.py",
+      "upstream_path": "skills/last30days/scripts/lib/skill_meta.py",
+      "sha256": "41502f6cccff432fe598af5e56c8fe1672f25155f39c07c4b08358a96cd83acd"
+    },
+    {
+      "path": "scripts/lib/snippet.py",
+      "upstream_path": "skills/last30days/scripts/lib/snippet.py",
+      "sha256": "1f6d626dc05993e5d13c367a08e42cdf5787ae7288c4e7ae7c0419a5ebae8055"
+    },
+    {
+      "path": "scripts/lib/sqlite_snapshot.py",
+      "upstream_path": "skills/last30days/scripts/lib/sqlite_snapshot.py",
+      "sha256": "45228834236aa903e5cb9ae354990c14ea8f1648fb62d3e2327f232f78ae966f"
+    },
+    {
+      "path": "scripts/lib/stocktwits.py",
+      "upstream_path": "skills/last30days/scripts/lib/stocktwits.py",
+      "sha256": "b6051824d6703dbd32bb1bcdfb263b9164d15a145955f1a2a3227bd5e433c309"
+    },
+    {
+      "path": "scripts/lib/subproc.py",
+      "upstream_path": "skills/last30days/scripts/lib/subproc.py",
+      "sha256": "9c5c08ffcfdb48b57ea7df61e32424fcf78e4afb7d797a72f3ad2d94e7ff5c7c"
+    },
+    {
+      "path": "scripts/lib/techmeme.py",
+      "upstream_path": "skills/last30days/scripts/lib/techmeme.py",
+      "sha256": "9354692b23a78741cfd757c47ae2156555cd5dcf950e0c804f9517503661f22e"
+    },
+    {
+      "path": "scripts/lib/telegram.py",
+      "upstream_path": "skills/last30days/scripts/lib/telegram.py",
+      "sha256": "5f18e48993e6eae63e0b1dc2acb33ffc7ad6039f886f15ebcebaed3adeb61725"
+    },
+    {
+      "path": "scripts/lib/threads.py",
+      "upstream_path": "skills/last30days/scripts/lib/threads.py",
+      "sha256": "8e14334c4bf316288c44c716aa275c2b79b4da8bbaffeabb656c5063804d7e49"
+    },
+    {
+      "path": "scripts/lib/tiktok.py",
+      "upstream_path": "skills/last30days/scripts/lib/tiktok.py",
+      "sha256": "afa2a08cbcefbe66ec16210c459c7013c24684937e6ae8fd6333643f870b31e2"
+    },
+    {
+      "path": "scripts/lib/topic_shape.py",
+      "upstream_path": "skills/last30days/scripts/lib/topic_shape.py",
+      "sha256": "c5ed0dc374818a9925e6f76bf650438ee670191f429d0fb05647455ac79029f9"
+    },
+    {
+      "path": "scripts/lib/transcribe.py",
+      "upstream_path": "skills/last30days/scripts/lib/transcribe.py",
+      "sha256": "5044e14d662b70342333d1c122f2b5b0b6e0b387fc44fb49ddd98ab98417529a"
+    },
+    {
+      "path": "scripts/lib/trustpilot.py",
+      "upstream_path": "skills/last30days/scripts/lib/trustpilot.py",
+      "sha256": "f9db5806ce471b0156fda09fa5b1d4942a2e4c2ee97caf7ec4d017660d921200"
+    },
+    {
+      "path": "scripts/lib/truthsocial.py",
+      "upstream_path": "skills/last30days/scripts/lib/truthsocial.py",
+      "sha256": "ad6cc7327a2bc1417c8f23545ad6f34e1cae584f8e904f599ab86f12dd01538a"
+    },
+    {
+      "path": "scripts/lib/ui.py",
+      "upstream_path": "skills/last30days/scripts/lib/ui.py",
+      "sha256": "78cf4051be26fda2120254925c219dea38c6f0bfa04fd4fd19bf5aa15d024965"
+    },
+    {
+      "path": "scripts/lib/usage.py",
+      "upstream_path": "skills/last30days/scripts/lib/usage.py",
+      "sha256": "e921e6e0d1b833b2e2d9e848678f0b08f4c8643bf2c9aaa61ea1e8a713a5218f"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/LICENSE",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/LICENSE",
+      "sha256": "62316704df7426e5a79d2827ff8aca36e9abb3a73b8e68557030749ebefec667"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/bird-search.mjs",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/bird-search.mjs",
+      "sha256": "733df875b4a0fadc55216bde9903e7e154496ab7ae421013097206382231cf5e"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/cookies.js",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/cookies.js",
+      "sha256": "66044440cef3d3b3e3136091b6e224051e8ff97fb1d156f40ccf2d4f3cf203ae"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/features.json",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/features.json",
+      "sha256": "36361f4cae0040255f84709459ebb1f0131566a567269ed7b99d073cad930f66"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/paginate-cursor.js",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/paginate-cursor.js",
+      "sha256": "5f20227de1d68250ad59b7ad593db4bfb1d0f1a21694963eab3ed413c2d0d5c0"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/query-ids.json",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/query-ids.json",
+      "sha256": "eba47a9d26f87d0b4eb8a4f554833ed8d11b3d8728e363deeae702d09f87fc02"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/runtime-features.js",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/runtime-features.js",
+      "sha256": "f41614d62b6c91dfc85fc4af389e6f49435324bf26460b715a991486609579d8"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/runtime-query-ids.js",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/runtime-query-ids.js",
+      "sha256": "0f5c61dbaad3de7fb44a14c57ed005228e51f9fc361472eff59bff4cb2a1199e"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/twitter-client-base.js",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/twitter-client-base.js",
+      "sha256": "ea972b7894458e78edd1927d102a052ae45726a7c967b376ac7f5544f5b65499"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/twitter-client-constants.js",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/twitter-client-constants.js",
+      "sha256": "27bd1416ff1f5d4f4516d784a8fb9ee08a87413f07b375752821a32e5b0cd6e3"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/twitter-client-features.js",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/twitter-client-features.js",
+      "sha256": "4b4f2048069f751a821777cb2084f3b9126d99a958494fef71f0699d8145c4dd"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/twitter-client-search.js",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/twitter-client-search.js",
+      "sha256": "01fdf80fcc383bffd0bf3df11b55293133dcc9cc03054235c1211e5381cd2551"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/twitter-client-types.js",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/twitter-client-types.js",
+      "sha256": "6450f74c664db958d703e09288184ef1ca5f622782f9e11a5a9bfa3d3c78c534"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/lib/twitter-client-utils.js",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/lib/twitter-client-utils.js",
+      "sha256": "b230db5583760ccd0b5b5fb1592f449a7d0bc92f6184808e8ffb6f8968df20e9"
+    },
+    {
+      "path": "scripts/lib/vendor/bird-search/package.json",
+      "upstream_path": "skills/last30days/scripts/lib/vendor/bird-search/package.json",
+      "sha256": "96b65305969a179ee7a7735f1b475599d6035f32fda1fd030ea57ee09380cdb5"
+    },
+    {
+      "path": "scripts/lib/web_fetch_keyless.py",
+      "upstream_path": "skills/last30days/scripts/lib/web_fetch_keyless.py",
+      "sha256": "3cc82640488812026009d5993b0aef6e04b54d1a9ade0773bd7c2310f9833d00"
+    },
+    {
+      "path": "scripts/lib/web_search_keyless.py",
+      "upstream_path": "skills/last30days/scripts/lib/web_search_keyless.py",
+      "sha256": "ba3a85c914a24a9bf13dc26dc147366d4f5b83a713ca32450cb0c6de27026c83"
+    },
+    {
+      "path": "scripts/lib/windows_job.py",
+      "upstream_path": "skills/last30days/scripts/lib/windows_job.py",
+      "sha256": "3a7077172e393baa4bf35663ad9d6055746aa0d3677968083d6fa989fbe67d58"
+    },
+    {
+      "path": "scripts/lib/x_api.py",
+      "upstream_path": "skills/last30days/scripts/lib/x_api.py",
+      "sha256": "5564e7335275dedc7faf6b2b3e387ad0eb681fe85b466ec55f675fb710443e56"
+    },
+    {
+      "path": "scripts/lib/x_envelope.py",
+      "upstream_path": "skills/last30days/scripts/lib/x_envelope.py",
+      "sha256": "e3ef4459257118ae492353126f7f534da29b536489cae17cadb7a44d7ab4c788"
+    },
+    {
+      "path": "scripts/lib/x_judge.py",
+      "upstream_path": "skills/last30days/scripts/lib/x_judge.py",
+      "sha256": "4972ac7d573fbec0e399e99d4cee9cc2602b9719867e0f932a23d7c0f15c5f7b"
+    },
+    {
+      "path": "scripts/lib/xai_x.py",
+      "upstream_path": "skills/last30days/scripts/lib/xai_x.py",
+      "sha256": "e541925a7e721d1c4b0e304f3fbe88ed132732e96783897fc45acb0dbb79d6c7"
+    },
+    {
+      "path": "scripts/lib/xiaohongshu_api.py",
+      "upstream_path": "skills/last30days/scripts/lib/xiaohongshu_api.py",
+      "sha256": "c7a29dfa03f871993dc13a8ad528beed8a648102404b658242ca57878077ef60"
+    },
+    {
+      "path": "scripts/lib/xquik.py",
+      "upstream_path": "skills/last30days/scripts/lib/xquik.py",
+      "sha256": "cddd7b95ead48331484f13bc85b1c50ccb22c3156922a2118ab71ed80b1ad2fe"
+    },
+    {
+      "path": "scripts/lib/xurl_x.py",
+      "upstream_path": "skills/last30days/scripts/lib/xurl_x.py",
+      "sha256": "347ecf5b39bc1d792f4cc9e41705352c66abb87fafa68855ac2c7a5eee3e366c"
+    },
+    {
+      "path": "scripts/lib/yahoo_finance.py",
+      "upstream_path": "skills/last30days/scripts/lib/yahoo_finance.py",
+      "sha256": "cbf8b6235a69a6f43658021ea414421f760af0c4160e6d228bf3b4372f897542"
+    },
+    {
+      "path": "scripts/lib/youtube_yt.py",
+      "upstream_path": "skills/last30days/scripts/lib/youtube_yt.py",
+      "sha256": "ca38c4e5997e2fcd5c91725b8259273eaf3389e851c0b747f8c4a6f48ac5fc0d"
+    },
+    {
+      "path": "scripts/reddit_canary.py",
+      "upstream_path": "skills/last30days/scripts/reddit_canary.py",
+      "sha256": "398cce5ea7090109ed62dda3b09edd844b0819401a7d0aecd94d728b6f99cc42"
+    },
+    {
+      "path": "scripts/setup-keychain.sh",
+      "upstream_path": "skills/last30days/scripts/setup-keychain.sh",
+      "sha256": "32c73cd7a7fc7e56bb88de825fabcda726831dbf8e5dfe33f897ed074daa4097"
+    },
+    {
+      "path": "scripts/setup-pass.sh",
+      "upstream_path": "skills/last30days/scripts/setup-pass.sh",
+      "sha256": "7bca9084d2e4d1d10f8b292f281a6ac3884c4d63111bc3aa9368e2c09f06abfc"
+    },
+    {
+      "path": "scripts/store.py",
+      "upstream_path": "skills/last30days/scripts/store.py",
+      "sha256": "a2935c3395c1e4b2c6d4e71321e21cdc93260a9fbc6649ab3bef8969c9460552"
+    },
+    {
+      "path": "scripts/test-v1-vs-v2.sh",
+      "upstream_path": "skills/last30days/scripts/test-v1-vs-v2.sh",
+      "sha256": "65d9c05d5c478263f8307379c234ad0f0c927900186b74633b6e1eaad6ed1e72"
+    },
+    {
+      "path": "scripts/test_device_auth.py",
+      "upstream_path": "skills/last30days/scripts/test_device_auth.py",
+      "sha256": "98b5f350936bf1664afd0cf40a668b0ab04c3b3da28f8dbf36d52e74a7ec6a74"
+    },
+    {
+      "path": "scripts/verify_v3.py",
+      "upstream_path": "skills/last30days/scripts/verify_v3.py",
+      "sha256": "d154d5c670d315d48ca10073eeac0c804b23b46c8e4f60704621cdf21d078370"
+    },
+    {
+      "path": "scripts/watchlist.py",
+      "upstream_path": "skills/last30days/scripts/watchlist.py",
+      "sha256": "ab89ca7796546d23fb885e87bd25a7faa027d579daf0402d04db42fbce1eff57"
+    },
+    {
+      "path": "scripts/x_lane_parity.py",
+      "upstream_path": "skills/last30days/scripts/x_lane_parity.py",
+      "sha256": "84c67104874856ebe0faa063345d4c3f042fd4ba17e8b76b15f18680ce2d1767"
+    }
+  ],
+  "upstream_documents": [
+    {
+      "path": "source/LICENSE",
+      "upstream_path": "LICENSE",
+      "sha256": "31803213a789825dc419de43542381e1d570b4408cf2bcf2e8a9947a6d3fd2ab"
+    },
+    {
+      "path": "source/README.md",
+      "upstream_path": "README.md",
+      "sha256": "43a1c3e0d758eb555a7f1e83450c2dfba1396469059d2613fe1a434b6a5a7bf1"
+    },
+    {
+      "path": "source/README.zh-CN.md",
+      "upstream_path": "README.zh-CN.md",
+      "sha256": "1afe46af130159c69eeafb331890a67e5b783fe381be235f76e49e5c2fbdd873"
+    },
+    {
+      "path": "source/CONFIGURATION.md",
+      "upstream_path": "CONFIGURATION.md",
+      "sha256": "4bf7db861f15e6daeac442a22712d0e405c7049f51bd9855cf1e135f7c0e4203"
+    },
+    {
+      "path": "source/CONCEPTS.md",
+      "upstream_path": "CONCEPTS.md",
+      "sha256": "d8d8b53f33d87f0ca2beb1b7599ea9501a61cca0e58e701b989f768b64cf467c"
+    },
+    {
+      "path": "source/SECURITY.md",
+      "upstream_path": "SECURITY.md",
+      "sha256": "0c2e053ebc9950c8f64098de4f65b16acf682aab39d1ab7cbe7cca63f14673e5"
+    }
+  ]
+}

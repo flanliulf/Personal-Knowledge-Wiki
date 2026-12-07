@@ -2,7 +2,7 @@
 name: x-arc-research
 description: "使用本机 Arc 已授权的 X 登录态，通过 last30days 检索指定方向的帖子，或发现某个领域最近讨论集中的话题。适用于找近期 X 原帖、查关键词或账号、整理领域热点。跨平台研究、X 官方趋势榜、读取已知微信链接正文请转交相应流程。"
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 ## 技能说明（Overview）
@@ -19,4 +19,4 @@ metadata:
 
 ## 维护与验证（Maintenance）
 
-更新上游版本前阅读 [依赖契约](references/dependency-contract.md)，复核适配点和输出结构。在源包目录运行 `python3 -B -m unittest discover -s tests`。实际登录态调用、静态检查和 Codex 宿主触发分别验证。本目录供项目维护，宿主安装单独进行。
+独立安装、排查清单错误或更新上游版本前阅读 [依赖契约](references/dependency-contract.md)，复核适配点和输出结构。在源包目录运行 `python3 -B -m unittest discover -s tests`。实际登录态调用、静态检查和 Codex 宿主触发分别验证。本目录供项目维护，宿主安装单独进行。

@@ -1,3 +1,4 @@
+import hashlib
 import io
 import json
 import os
@@ -68,6 +69,38 @@ class ResearchTests(unittest.TestCase):
     def test_dependency_mismatch(self):
         with tempfile.TemporaryDirectory() as temp, self.assertRaises(research.Failure):
             research.dependencies(temp)
+
+    def test_packaged_engine(self):
+        root = research.PACKAGE.parents[1] / 'last30days/last30days'
+        self.assertEqual(research.dependencies(None), root)
+        self.assertEqual(research.dependencies(str(root)), root)
+        manifest = json.loads((root.parent / 'upstream/UPSTREAM-MANIFEST.json').read_bytes())
+        self.assertEqual(manifest['commit'], research.PIN)
+
+    def test_engine_integrity_and_legacy_layout(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp).resolve() / 'engine'
+            root.mkdir()
+            engine = root / 'engine.py'
+            engine.write_bytes(b'original')
+            data = json.dumps({'files': [{'path': engine.name,
+                               'sha256': hashlib.sha256(engine.read_bytes()).hexdigest()}]}).encode()
+            digest = hashlib.sha256(data).hexdigest()
+            (root / 'UPSTREAM-MANIFEST.json').write_bytes(data)
+            manifest = root.parent / 'upstream/UPSTREAM-MANIFEST.json'
+            with patch.object(research, 'LEGACY_MANIFEST', digest), patch.object(research, 'MANIFEST', digest):
+                self.assertEqual(research.dependencies(str(root)), root)
+                manifest.parent.mkdir()
+                manifest.write_bytes(data + b' ')
+                with self.assertRaisesRegex(research.Failure, '清单不匹配'):
+                    research.dependencies(str(root))
+                manifest.write_bytes(data)
+                engine.write_bytes(b'modified')
+                with self.assertRaisesRegex(research.Failure, '哈希不一致'):
+                    research.dependencies(str(root))
+                engine.unlink()
+                with self.assertRaises(research.Failure):
+                    research.dependencies(str(root))
 
     def test_topic_and_hot_plan(self):
         self.assertEqual(research.make_plan('a', ['a', 'a'], 'topic')['subqueries'][0]['sources'], ['x'])
