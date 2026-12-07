@@ -1,0 +1,76 @@
+{
+  "repository": "https://github.com/Xquik-dev/x-twitter-scraper",
+  "commit": "3e69f1f1f45cf603a70f87b00aa4aa32d441062c",
+  "upstream_directory": "skills/x-twitter-scraper",
+  "archive_date": "2026-11-16",
+  "asset_name": "x-twitter-scraper",
+  "files": [
+    {
+      "path": "LICENSE",
+      "upstream_path": "skills/x-twitter-scraper/LICENSE",
+      "sha256": "591a93ca295f08caf49f4417eef0a085bb64d4b208ba8f186e0f0f027aebd4b5"
+    },
+    {
+      "path": "SKILL.md",
+      "upstream_path": "skills/x-twitter-scraper/SKILL.md",
+      "sha256": "31b72f4a6108bd9146aa532111980c8909a8de420ccd21026566f34dffcfb25e"
+    },
+    {
+      "path": "metadata.json",
+      "upstream_path": "skills/x-twitter-scraper/metadata.json",
+      "sha256": "a24d7821e411fd85448026ccdbf890cc26f031a05744c950198b8fa9efca7241"
+    },
+    {
+      "path": "references/compare-faq.md",
+      "upstream_path": "skills/x-twitter-scraper/references/compare-faq.md",
+      "sha256": "a8f43dce37fb1880e8915dfea30e673c376fbf0eb43841509121f6c2350e04b5"
+    },
+    {
+      "path": "references/extractions.md",
+      "upstream_path": "skills/x-twitter-scraper/references/extractions.md",
+      "sha256": "d036ee1329560263a98a61317925a88d83742e763de57770f8bfb99511f7542d"
+    },
+    {
+      "path": "references/mcp.md",
+      "upstream_path": "skills/x-twitter-scraper/references/mcp.md",
+      "sha256": "0752bd687139174561b3e7259d45e0be0fb26863c83319995fc2d8370bddd785"
+    },
+    {
+      "path": "references/monitors-webhooks.md",
+      "upstream_path": "skills/x-twitter-scraper/references/monitors-webhooks.md",
+      "sha256": "3241a25323ad932120502a55f4a47c894e966da5a3a37273c923e815a812c86f"
+    },
+    {
+      "path": "references/pricing.md",
+      "upstream_path": "skills/x-twitter-scraper/references/pricing.md",
+      "sha256": "cdcddf01ab74a60f2e7e3caeb508734a52e697a546a279672c42387298ba3989"
+    },
+    {
+      "path": "references/reads.md",
+      "upstream_path": "skills/x-twitter-scraper/references/reads.md",
+      "sha256": "041d38e9e711167e88962353df1e145a811e9f61f02132a81448e79b44cdb720"
+    },
+    {
+      "path": "references/writes.md",
+      "upstream_path": "skills/x-twitter-scraper/references/writes.md",
+      "sha256": "da45e61b6316323fe92f0b37811217b9a9f8c3d6095dc856d46df5ecce7b85a9"
+    }
+  ],
+  "upstream_documents": [
+    {
+      "path": "source/LICENSE",
+      "upstream_path": "LICENSE",
+      "sha256": "591a93ca295f08caf49f4417eef0a085bb64d4b208ba8f186e0f0f027aebd4b5"
+    },
+    {
+      "path": "source/README.md",
+      "upstream_path": "README.md",
+      "sha256": "87e6f4e2af9835794be92602642baec023ffc0fbf532a6931fb889262a0fb4ff"
+    },
+    {
+      "path": "source/llms-install.md",
+      "upstream_path": "llms-install.md",
+      "sha256": "68345b4c7f854f9c4617907917f015c5ec31388d75bca84229e0314fdbbd5f6c"
+    }
+  ]
+}
