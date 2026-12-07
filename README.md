@@ -71,7 +71,7 @@ prompts/
     └── output/                       # 两版对照表、执行结果、handoff 与迁移记录
 skills/
 ├── x-arc-research/
-│   ├── x-arc-research/  # Arc 登录态的 X 方向检索与领域热点发现
+│   ├── x-arc-research/  # 核心入口，Arc 登录态的 X 方向检索与领域热点发现
 │   └── output/          # 本机验证记录
 ├── wechat-article-fetcher/
 │   ├── wechat-article-fetcher/  # 公众号正文获取、指定目录保存、来源清单与测试
@@ -190,7 +190,7 @@ docs/
 | [ddd-domain-relationships](skills/ddd-domain-relationships/ddd-domain-relationships/SKILL.md) | 1.0.1：分析双向多重性、角色、关系属性、有效期、历史和限定符。基于第 05–06、20–21、24 讲，并核对第 33 讲演进反例；采用 base，未安装，真实宿主行为未验证。 |
 | [ddd-aggregate-design](skills/ddd-aggregate-design/ddd-aggregate-design/SKILL.md) | 1.0.1：从不变规则和并发场景比较聚合边界，分析封装、事务、版本保护与更新语义。基于第 14–17 讲，采用 base；未安装，真实宿主行为未验证。 |
 | [session-closeout-policy-check](skills/session-closeout-policy-check/session-closeout-policy-check/SKILL.md) | 1.0.0：会话收尾、提交前的通用规约审查；共享 Skill 评估符合性与规约演进，Codex/Claude Code 命令型 Hooks 显式触发，可选 Git 入口核对实际 index。采用 base；源包未安装，真实宿主事件未验证。 |
-| [x-arc-research](skills/x-arc-research/x-arc-research/SKILL.md) | 1.1.0 使用选定的 Arc 登录态，通过[固定版本 last30days](skills/x-arc-research/x-arc-research/references/dependency-contract.md) 检索 X 原帖，按领域归纳讨论，保留原帖链接、实际时间范围和待核验线索。 |
+| [x-arc-research](skills/x-arc-research/x-arc-research/SKILL.md) | 2.0.0 仅在授权范围内使用选定的 Arc 登录态，通过[固定版本 last30days](skills/x-arc-research/x-arc-research/references/dependency-contract.md) 检索 X 原帖，按领域归纳讨论，保留原帖链接、实际时间范围和待核验线索。 |
 | [wechat-article-fetcher](skills/wechat-article-fetcher/wechat-article-fetcher/SKILL.md) | 1.0.0：通过 Article Lens MCP 单篇或批量获取公开公众号文章，保存原样 Markdown、返回对象及执行清单到用户指定目录；保留截断和失败状态，不覆盖既有文件。采用 base 与 Codex 适用规则；21 项脚本测试及单篇实际读取通过，源包未安装，宿主触发未验证，不支持视频号。检查及真实调用证据仅保存在本机 `skills/wechat-article-fetcher/output/creation-1.0.0/`。 |
 | [oi-beginner-tutor](skills/oi-beginner-tutor/oi-beginner-tutor/SKILL.md) | 1.0.0：信息学奥赛（NOIP/CSP/洛谷）入门学生的解题辅导；按请求分流到完整讲解七段式（含 C++/Java 对照片段）、改正解与错误定位、数据规模解读、画图、提示梯度和学习方法；附支持 .cpp/.java/.py 的对拍脚本。另提供 [Gemini 网页版单文件派生版](skills/oi-beginner-tutor/variants/gemini-web/SKILL.md)（内联全部参考资料，不含脚本，未在 Gemini 中试用）。从两段辅导会话提炼，采用 base；本机安装副本为整理前版本，尚未同步；对拍脚本已实测，真实宿主行为未验证，题单题号未逐一核实。 |
 | [delivery-tech-design-doc](skills/delivery-tech-design-doc/delivery-tech-design-doc/SKILL.md) | 1.0.0：在微盛（Wshoto）企微管家 SCRM 私有化交付项目或其他“标准产品加定制”的交付项目里，编制或修订交给客户评审的总体技术方案及同类文档（部署方案、运维手册、安全方案、容灾切换预案、接口对接说明）；默认露出公司和产品名称，开工时明确要求时可去品牌；覆盖前置材料核验、修订方案与批注逐条对账、大纲与逐节评审问题、事实分级与数字自洽、配图规格与图文回查、套客户 docx 模板生成 Word 并核对。附六个脚本（批注与修订提取、Markdown 转 Word 且样式按模板探测、源文件一致性检查、Word 结构核对、archify 图导出与字号报告、裁白边）和三个模板；不含客户模板。从一次真实修订提炼并已脱敏，采用 base；脚本已在原项目材料上复现原成品（图 13、表 72、批注与修订 0，逐块一致），已安装到本机用户级技能目录并被宿主发现；Word 未在 Word/WPS 中打开核对，真实触发率未验证（命令行登录过期），图中文字偏小问题只有画布宽度预算这一可靠办法；同类文档骨架和去品牌写法未在真实文档上用过。源包含公司和产品名称，公开提交前需确认。 |

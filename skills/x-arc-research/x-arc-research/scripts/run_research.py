@@ -19,7 +19,7 @@ from urllib.parse import urlsplit
 from uuid import uuid4
 
 PACKAGE = Path(__file__).resolve().parents[1]
-VERSION = '1.1.0'
+VERSION = '2.0.0'
 MANIFEST = 'be544734a9aec5102312468ae62b6289f75b14076d48578add6452a207681974'
 LEGACY_MANIFEST = '60b8d6ba32e6c09ef44146a000db4e5fee007ab51ee8d7414d2e5df2fc001763'
 PIN = 'd2c8949ad189929c0423d3d67018ae1326fc6a31'
@@ -40,7 +40,7 @@ def dependencies(explicit):
         # 兼容独立安装的旧快照，仍须匹配原清单和全部文件。
         manifest = root / 'UPSTREAM-MANIFEST.json'
         expected = LEGACY_MANIFEST
-    if not manifest.is_file():
+    if not manifest.is_file() or manifest.is_symlink():
         raise Failure('未找到 last30days 清单，请用 --engine-root 指定收录包的源目录')
     data = manifest.read_bytes()
     if hashlib.sha256(data).hexdigest() != expected:
@@ -48,7 +48,7 @@ def dependencies(explicit):
     entries = json.loads(data)['files']
     for item in entries:
         p = root / item['path']
-        if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest() != item['sha256']:
+        if not p.is_file() or p.is_symlink() or not p.resolve().is_relative_to(root) or hashlib.sha256(p.read_bytes()).hexdigest() != item['sha256']:
             raise Failure('依赖文件与收录时的哈希不一致')
     return root
 
@@ -171,15 +171,42 @@ def public_fields(row, start, end, handles, excludes, language):
     if not start <= when <= end or (handles and author.lower() not in handles):
         return None
     excerpt = row.get('body') or row.get('snippet') or row.get('title') or ''
+    if not isinstance(excerpt, str):
+        raise ValueError('post text')
     if not excerpt.strip() or any(word in excerpt.casefold() for word in excludes):
         return None
     lang = (row.get('metadata') or {}).get('lang')
+    if lang is not None and not isinstance(lang, str):
+        raise ValueError('language')
     if language and lang and lang.split('-')[0].lower() != language:
         return None
     return {'id': post_id, 'url': f'https://x.com/{author}/status/{post_id}', 'author': author,
             'published_at': stamp, 'excerpt': excerpt[:500], 'language': lang or ('needs_review' if language else None),
             'engagement': {k: v for k, v in (row.get('engagement') or {}).items()
                            if k in ('likes', 'replies', 'reposts', 'quotes', 'views') and type(v) in (int, float)}}
+
+
+def coverage(raw):
+    """在构造报告前只读取一次可能缺失或为空的覆盖字段。"""
+    if not isinstance(raw, dict) or not isinstance(raw.get('source_status'), dict):
+        raise ValueError('source status')
+    state = raw['source_status']['x']['state']
+    if not isinstance(state, str) or not state:
+        raise ValueError('source state')
+    if state not in ('ok', 'partial', 'no-results'):
+        return {'x_state': state, 'returned': 0, 'clusters': 0}
+    rows = raw['items_by_source']['x']
+    clusters = raw['clusters']
+    ranked = raw['ranked_candidates']
+    if not all(isinstance(items, list) and all(isinstance(x, dict) for x in items)
+               for items in (rows, clusters, ranked)):
+        raise ValueError('source arrays')
+    if date.fromisoformat(raw['range_from']) > date.fromisoformat(raw['range_to']):
+        raise ValueError('source window')
+    if any(not isinstance(c['title'], str) or not isinstance(c['cluster_id'], str)
+           for c in clusters):
+        raise ValueError('cluster')
+    return {'x_state': state, 'returned': len(rows), 'clusters': len(clusters)}
 
 
 def collect(raw, handles, excludes, language, exact=None):
@@ -272,7 +299,8 @@ def run(a):
     dest = None if a.no_save or directory == '' else Path(directory).expanduser().resolve()
     if dest and (dest.is_relative_to(PACKAGE) or dest.is_relative_to(root)):
         raise Failure('成果目录必须位于 Skill 源包以外')
-    raw = {}
+    stats = {'x_state': None, 'returned': 0, 'clusters': 0}
+    start = end = None
     posts = []
     leads = []
     doctor = 'unknown'
@@ -295,11 +323,14 @@ def run(a):
                 for q in plan['subqueries']:
                     q['search_query'] += ' '+filt
             raw = execute(root, profile, env, [*flags,'--',topic], json.dumps(plan).encode(), 300)
+            checked = coverage(raw)
             posts, leads, status = collect(raw, handles, [w.casefold() for w in a.exclude], a.language, a.exact)
+            stats = checked
+            if checked['x_state'] in ('ok', 'partial', 'no-results'):
+                start, end = raw['range_from'], raw['range_to']
         except Failure as exc:
             status = str(exc)
         except (TypeError, KeyError, ValueError, AttributeError):
-            raw = {}
             status = 'schema_error'
     groups = {}
     for post in posts:
@@ -310,12 +341,12 @@ def run(a):
              [p for group in groups.values() for p in group[1:]]) if a.mode == 'hot' else posts
     shown = shown[:a.limit]
     manifest = {'version':VERSION,'upstream':PIN,'mode':a.mode,'topic':topic,'status':status,
-                'doctor_backend':doctor,'days':a.days,'as_of':a.as_of.isoformat(),'range_from':raw.get('range_from'),
-                'range_to':raw.get('range_to'),'sampled_at':datetime.now(timezone.utc).isoformat(),
+                'doctor_backend':doctor,'days':a.days,'as_of':a.as_of.isoformat(),'range_from':start,
+                'range_to':end,'sampled_at':datetime.now(timezone.utc).isoformat(),
                 'eligible_posts':len(posts),'literal_leads':len(leads),'displayed':len(shown),'language_filter':a.language,
                 'handles':sorted(handles),'exclude_terms':a.exclude}
     lines = ['# '+plain(topic), '', '本轮状态 `'+status+'`。领域内检索样本共 '+str(len(posts))+' 条合格帖子。','']
-    returned = len(raw.get('items_by_source', {}).get('x', []))
+    returned = stats['returned']
     if manifest['range_from'] and manifest['range_to']:
         lines.append(f"检索窗口 {manifest['range_from']} 至 {manifest['range_to']}。X 返回 {returned} 条原始记录。")
     if a.mode == 'hot':
@@ -339,8 +370,7 @@ def run(a):
         for post in leads[:a.limit]:
             lines.append(f"- {post['published_at'][:10]} · {plain(post['excerpt'][:220])} [原帖]({post['url']})")
     emit(dest, {'literal-leads.json': leads, 'report.md':'\n'.join(lines)+'\n','posts.json':posts,'query-plan.json':plan,
-                'run-manifest.json':manifest,'engine/coverage.json':{'x_state':raw.get('source_status',{}).get('x',{}).get('state'),
-                'returned':len(raw.get('items_by_source',{}).get('x',[])), 'clusters':len(raw.get('clusters',[]))}})
+                'run-manifest.json':manifest,'engine/coverage.json':stats})
     return 0 if status in GOOD else 1
 
 

@@ -102,6 +102,33 @@ class ResearchTests(unittest.TestCase):
                 with self.assertRaises(research.Failure):
                     research.dependencies(str(root))
 
+    def run_mock(self, raw):
+        with patch.object(sys, 'argv', ['research', '--topic', 'offline', '--no-save']), \
+             patch.object(research, 'preferences', return_value={'FROM_BROWSER':'arc', 'BROWSER_CONSENT':'true'}), \
+             patch.object(research.platform, 'system', return_value='Darwin'), \
+             patch.object(research.shutil, 'which', return_value='node'), \
+             patch.object(research.subprocess, 'check_output', return_value='v24.0.0 --use-env-proxy'), \
+             patch.object(research, 'select_profile', return_value='Default'), \
+             patch.object(research, 'execute', side_effect=[{}, raw]), \
+             redirect_stdout(io.StringIO()) as out:
+            code = research.main()
+        result = json.loads(out.getvalue())
+        return code, result['run-manifest.json']['status'], result['engine/coverage.json']
+
+    def test_malformed_response_is_reportable(self):
+        for raw in [None, {'source_status': {'x': {'state': 'schema-drift'}}, 'items_by_source': None},
+                    dict(sample(), items_by_source={'x': None}), dict(sample(), items_by_source=None),
+                    dict(sample(), clusters=None), dict(sample(), ranked_candidates={}),
+                    dict(sample(), source_status={'x': None}), dict(sample(), range_to='bad')]:
+            with self.subTest(raw=raw):
+                code, status, coverage = self.run_mock(raw)
+                self.assertEqual((code, status, coverage['returned']), (1, 'schema_error', 0))
+
+    def test_coverage_and_upstream_failure(self):
+        self.assertEqual(self.run_mock(sample()), (0, 'success', {'x_state':'ok','returned':1,'clusters':1}))
+        self.assertEqual(self.run_mock({'source_status':{'x':{'state':'rate-limited'}}})[:2],
+                         (1, 'rate_limited'))
+
     def test_topic_and_hot_plan(self):
         self.assertEqual(research.make_plan('a', ['a', 'a'], 'topic')['subqueries'][0]['sources'], ['x'])
         self.assertEqual(len(research.make_plan('a', ['a', 'b'], 'hot')['subqueries']), 2)
