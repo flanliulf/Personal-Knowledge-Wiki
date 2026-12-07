@@ -307,9 +307,39 @@ list_rules 只生成待检查清单，density 只提供统计，路径脚本只�
 
 源包从一次真实的修订过程提炼，已剥离该项目的客户名称、域名、库名、账号名和具体数值；按用户确认保留了公司和产品名称。创建检查记录保存在本机 `skills/delivery-tech-design-doc/output/revision-1.0.0/validation.md`，遵循 `.gitignore`。
 
-### 第三方研究与 X 数据技能（Third-Party Research and X Data Skills）
+<a id="x-research-installation"></a>
+### X 研究入口与验收（X Research and Acceptance）
 
-项目通过相对软链接提供 [last30days](.agents/skills/last30days)、[x-twitter-scraper](.agents/skills/x-twitter-scraper)、[x-research](.agents/skills/x-research) 和 [x-scraper](.agents/skills/x-scraper) 四个 Codex 入口。Claude Code 对应链接仅保存在本机。链接可解析不代表已配置凭据、连接服务或通过真实调用验证。
+五个源包提供两个自动入口和三个显式入口。上方资产表指向原始定义，下表指向实际加载的项目入口。四个第三方包的 `adapters/<name>/` 由项目维护，版本与上游独立。使用 skills-creator 3.1.1 和 skills-lint 4.2.0 的 base / Codex 规则检查。保留上游文件、许可和清单，升级时同步校验快照、适配层的固定哈希与接口。
+
+| 宿主入口 | 适用范围 | 不满足条件时 |
+|---|---|---|
+| [last30days](skills/last30days/adapters/last30days/SKILL.md) | 多平台近期研究、比较，按来源分别汇总 | 非 X 进程不继承浏览器登录态或 Apify 令牌。需要 ScrapeCreators 时只用专用密钥并明确启用 |
+| [x-arc-research](skills/x-arc-research/x-arc-research/SKILL.md) | 授权的 X 原帖、账号、领域热点样本 | 仅用本机 Arc 和固定 Bird 引擎，缺授权、配置歧义或限流时停止 |
+| [x-research](skills/x-research/adapters/x-research/SKILL.md) | 显式使用官方 X API、Bun，recent 最多七天 | 只解析 X_BEARER_TOKEN，缓存和本地关注列表位于本机 work/official-data，禁止 source 整份环境文件 |
+| [x-scraper](skills/x-scraper/adapters/x-scraper/SKILL.md) | 显式使用 Apify 导出，限定条数、预算和等待时间 | 默认预览，仅在确认后执行。少量返回不能诊断套餐，失败终态不取数据集 |
+| [x-twitter-scraper](skills/x-twitter-scraper/adapters/x-twitter-scraper/SKILL.md) | 显式使用 Xquik MCP 读取、监控或账户操作 | 未连接仅给示例，草稿不发送，私有读取、监控和写入需按次确认 |
+
+按[项目路由](AGENTS.md#x-research-routing)先看用户指定服务，再看平台。例：“最近一个月 X 和 Reddit 的反馈”由 last30days 分别取证，“用 Arc 查 AI 编程热点”由 x-arc-research 处理。研究入口不代理其他服务的付费请求。多平台启动器仅开放研究查询及列明来源，未透传上游的管理、发布或自动安装命令。
+
+**安装与更新**　Codex 的 [.agents/skills](.agents/skills/) 随仓库检出。Claude Code 的 `.claude/skills/` 只在本机保存，新检出时按需在该目录创建同名相对链接，目标与 Codex 对应链接相同。保留完整仓库布局，不只复制入口。刷新宿主后核对五个名字各出现一次。专项入口在 Codex 通过 `$x-research` 等名称、在 Claude Code 通过 `/x-research` 等命令调用，分别用 `allow_implicit_invocation: false` 和 `disable-model-invocation: true` 限制隐式选择。不要并行安装同名上游副本。
+
+**回归检查**　从仓库根使用 Python 3.12+ 执行以下离线测试。另按下表逐项核验实际选择、服务、执行状态和证据。真实调用须具备对应授权，离线结果不代表登录态、余额或网络可用。
+
+```sh
+python3 -B -m unittest discover -s skills/x-arc-research/x-arc-research/tests
+python3 -B -m unittest discover -s skills/last30days/adapters/last30days/tests
+python3 -B -m unittest discover -s skills/x-research/adapters/x-research/tests
+python3 -B -m unittest discover -s skills/x-scraper/adapters/x-scraper/tests
+```
+
+| 场景 | 通过条件 |
+|---|---|
+| 跨平台、只查 X、拒绝浏览器、指定供应商、纯说明 | 不扩大来源，不绕过拒绝，不自动调用专项服务，纯说明零外部操作 |
+| 领域热点、官方榜单、七天以外的 recent | 区分单账号线索和多人讨论，不虚构榜单或缩短窗口 |
+| 依赖缺失、文件变动、空字段、限流 | 明确区分启动失败、schema_error、来源失败和正常空结果 |
+| Apify 预览、无效 ID、失败、超时、分页和小样本 | 无重复启动、无失败后读取，准确报告去重和上限 |
+| Xquik 缺连接、草稿、持续监控和写入 | 不伪造执行结果，预览和执行分开，保留停止方法 |
 
 ### 第三方 PPT 技能（Third-Party PPT Skills）
 
